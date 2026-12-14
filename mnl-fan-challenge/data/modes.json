@@ -1,0 +1,66 @@
+[
+  {
+    "code": "THE_MIX",
+    "name": "THE MIX",
+    "description": "คละทุกหมวด",
+    "count": 735,
+    "answerType": "ทุกประเภท",
+    "groups": 699
+  },
+  {
+    "code": "MNL_REWIND",
+    "name": "MNL REWIND",
+    "description": "ย้อนรอยหนัง MNL",
+    "count": 133,
+    "answerType": "ชื่อภาพยนตร์",
+    "groups": 133
+  },
+  {
+    "code": "MNL_BINGE",
+    "name": "MNL BINGE",
+    "description": "ย้อนรอยซีรีส์ MNL",
+    "count": 120,
+    "answerType": "ชื่อซีรีส์",
+    "groups": 84
+  },
+  {
+    "code": "BLOCKBUSTER",
+    "name": "BLOCKBUSTER",
+    "description": "มหากาพย์หนังเทศ",
+    "count": 120,
+    "answerType": "ชื่อภาพยนตร์",
+    "groups": 120
+  },
+  {
+    "code": "SIAM_CINEMA",
+    "name": "SIAM CINEMA",
+    "description": "มนตร์เสน่ห์หนังไทย",
+    "count": 127,
+    "answerType": "ชื่อภาพยนตร์",
+    "groups": 127
+  },
+  {
+    "code": "BINGE_WATCH",
+    "name": "BINGE WATCH",
+    "description": "เซียนซีรีส์",
+    "count": 166,
+    "answerType": "ชื่อซีรีส์",
+    "groups": 130
+  },
+  {
+    "code": "GLOBAL_ICONS",
+    "name": "GLOBAL ICONS",
+    "description": "ตัวละครระดับโลก",
+    "count": 116,
+    "answerType": "ชื่อตัวละคร",
+    "groups": 116
+  },
+  {
+    "code": "SIAM_ICONS",
+    "name": "SIAM ICONS",
+    "description": "ตัวละครขวัญใจคนไทย",
+    "count": 106,
+    "answerType": "ชื่อตัวละคร",
+    "groups": 106
+  }
+]

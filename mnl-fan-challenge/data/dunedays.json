@@ -1,0 +1,182 @@
+{
+  "trivia": [
+    {
+      "franchise": "Dune",
+      "question": "พ่อของ Paul ชื่ออะไร",
+      "answer": "Leto"
+    },
+    {
+      "franchise": "Dune",
+      "question": "Paul มีพี่น้องหรือไม่",
+      "answer": "มี -> Alia"
+    },
+    {
+      "franchise": "Dune",
+      "question": "Chani เจอพอลครั้งแรกในภาค 2 ใช่หรือไม่",
+      "answer": "ไม่ใช่ -> ภาค 1"
+    },
+    {
+      "franchise": "Dune",
+      "question": "ควิซซาค ฮาเดอราค คือชื่อที่ Fremen ตั้งให้พอลใช่หรือไม่",
+      "answer": "ไม่ใช่ -> เป็นชื่อที่ เบนิเจสเซริต ตั้งให้"
+    },
+    {
+      "franchise": "Dune",
+      "question": "ตอนจบภาคสอง พอลขอใครแต่งงาน",
+      "answer": "เจ้าหญิงอิลูราน"
+    },
+    {
+      "franchise": "Dune",
+      "question": "ดาวของตระกูล อาเทรดิส ชื่อ อารราคิส ใช่หรือไม่",
+      "answer": "ไม่ใช่ -> ชื่อ คาลาดาน"
+    },
+    {
+      "franchise": "Dune",
+      "question": "อาวุธลับของตระกูลที่พ่อของพอลทิ้งไว้ให้ คืออะไร",
+      "answer": "นิวเคลียร์"
+    },
+    {
+      "franchise": "Dune",
+      "question": "หนอนในดูนที่ผลิต Spice ชื่ออะไร",
+      "answer": "ไชอา ฮูลูด"
+    },
+    {
+      "franchise": "Dune",
+      "question": "องครักษ์ของพอลชื่ออะไร",
+      "answer": "ดันแคน ไอดาโฮ่"
+    },
+    {
+      "franchise": "Dune",
+      "question": "ในภาคสอง พอล เดินทางไปแดนเหนือหรือแดนใต้ เพื่อแดกน้ำหนอน",
+      "answer": "แดนใต้"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "หนัง Marvel ก่อน Doomsday คืออะไร",
+      "answer": "Spiderman Brand New Day"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "Captain America มีชื่อจริงว่าอะไร",
+      "answer": "Sam Wilson"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "ตอนนี้ใครอยู่ในตึก Avengers Tower",
+      "answer": "Thunderbolts / New Avengers"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "ชื่อเต็มของ Thor คืออะไร",
+      "answer": "Thor Odinson"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "Fantastic 4 สี่คนมีใครบ้าง",
+      "answer": "Reed / Sue / Johnny / Ben"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "ตอนจบ Endgame Steve หนีไปอยู่กับใคร",
+      "answer": "Peggy Carter"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "ประเทศของ ดร ดูม ชื่ออะไร",
+      "answer": "Latveria"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "Loki ปรากฎตัวครั้งแรกเรื่องไหน",
+      "answer": "Thor 1"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "Shang Chi ปรากฎตัวครั้งแรกในเรื่องไหน",
+      "answer": "Shang Chi"
+    },
+    {
+      "franchise": "Doomsday",
+      "question": "Dr.Strange เรียนวิชาเวทย์มนต์กับใคร",
+      "answer": "The Ancient One"
+    }
+  ],
+  "characters": [
+    {
+      "franchise": "Dune",
+      "answer": "Alia Atreides",
+      "clues": [
+        "ชั้นอยู่ใน Dune Part 2",
+        "ชั้นเป็นผู้หญิงนะ",
+        "พอลเห็นอนาคตหรอ ชั้นก็เห็นเหมือนกัน",
+        "ชั้นรักพอลมากนะ",
+        "ชั้นเคยเล่น X-Men ด้วยแหละ"
+      ]
+    },
+    {
+      "franchise": "Dune",
+      "answer": "Stilgar",
+      "clues": [
+        "ชั้นอยูู่ใน Dune Part 1 และ 2",
+        "ชั้นเป็นผู้ชาย",
+        "อยากรอดในอาร์ราคิส จงตามชั้นมา",
+        "คนที่ถ่อมตนขนาดนี้ ต้องเป็น มอดดีบ แน่ๆ",
+        "ลีซาน อัลไกอีบ"
+      ]
+    },
+    {
+      "franchise": "Doomsday",
+      "answer": "Magneto",
+      "clues": [
+        "ชั้นปรากฎตัวในหนังมาแล้ว 8 เรื่อง",
+        "เครื่องบิน เรือดำน้ำ นี่ของโปรดชั้นเลย",
+        "ชั้นบินได้นะ",
+        "ชั้นไม่ใช่ Avengers",
+        "ผมชั้นยาวสลวยนะ แต่ชั้นต้องใส่หมวกไว้ก่อน เพื่อความปลอดภัย"
+      ]
+    },
+    {
+      "franchise": "Doomsday",
+      "answer": "Loki",
+      "clues": [
+        "Doomsday นี่เป็นเรื่องที่ 8 ของชั้นแล้วนะเนี่ย",
+        "ถ้าไม่มีชั้น ก็ไม่มี Avengers",
+        "ชั้นใช้เวทย์มนต์เป็นหลัก",
+        "ชั้นปรากฎตัวในซีรีส์ด้วยนะ",
+        "ชั้นเคยตายมาแล้ว ดร ดูม แม่งคงงั้นๆแหละ"
+      ]
+    }
+  ],
+  "timelines": [
+    {
+      "franchise": "Dune",
+      "events": [
+        "ตระกูลอาเทรดีสถูกมอบหมายให้ปกครองอาร์ราคิส",
+        "พอลถูกแม่ใหญ่ทดสอบ",
+        "Leto ลอบสังหารบารอน วลาดิเมียร์ ฮาโคเน่น",
+        "ดันแคนไอดาโฮ่ถูกสังหาร",
+        "พอลเจอกับชานี่ครั้งแรก",
+        "พอลขี่หนอนครั้งแรก",
+        "เฟรเมนเชื่อว่าพอลเป็นลีซานอัลไกอีบ",
+        "พอลยิงนิวเคลียร์ใส่กองทัพของจักรพรรดิ",
+        "พอลฆ่าบารอน",
+        "พอลชนะเฟย์ตเลาต้า"
+      ]
+    },
+    {
+      "franchise": "Doomsday",
+      "events": [
+        "สตีฟ โรเจอร์ส กลายเป็นกัปตันอเมริกา",
+        "ธอร์ถูกส่งมา New Mexico",
+        "คนครึ่งจักรวาลหายไป เพราะธานอสดีดนิ้ว",
+        "Loki เจอกับ TVA ครั้งแรก",
+        "โทนี่สตาร์ค ตาย เพื่อปกป้องโลกจากธานอส",
+        "สตีฟยกโล่กัปตันให้กับแซม",
+        "ปีเตอร์ปาร์คเกอร์ขอให้ Strange ทำให้ทุกคนลืมเค้า",
+        "ชูริ กลายเป็น Black Panther ต่อจากพี่ชาย",
+        "ก่อตั้งทีม New Avengers",
+        "จีนเกรย์ปรากฎตัวใน MCU"
+      ]
+    }
+  ]
+}

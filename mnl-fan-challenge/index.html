@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0d0b10" />
+    <title>MNL FAN CHALLENGE | ROOM 508</title>
+    <link rel="stylesheet" href="./css/style.css?v=ep02" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-X713NGNFTT"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-X713NGNFTT', {
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false
+      });
+    </script>
+  </head>
+  <body>
+    <header>
+      <button id="home" aria-label="หน้าหลัก">
+        <img src="./assets/logo.png" alt="MNL" />
+      </button>
+      <strong>FAN CHALLENGE</strong
+      ><button hidden id="back" aria-label="ย้อนกลับ"></button
+      ><span id="crumb"></span>
+      <div class="nav-actions">
+        <button id="history" aria-label="ประวัติคะแนน">
+          <span>ประวัติคะแนน</span>
+        </button>
+        <button id="fullscreen" hidden></button>
+      </div>
+    </header>
+    <main tabindex="-1" id="app" aria-live="polite">กำลังโหลดข้อมูล…</main>
+    <footer>ROOM 508 · MNL FAN CHALLENGE</footer>
+    <script type="module" src="./js/app.js?v=ep02-focus"></script>
+  </body>
+</html>

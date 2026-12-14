@@ -1,0 +1,56 @@
+[
+  {
+    "id": "demo-1",
+    "category": "CHARACTER",
+    "question": "ตัวละครใดในจักรวาลภาพยนตร์ Marvel ที่มีคุณสมบัติทั้ง 5 ข้อต่อไปนี้?",
+    "clues": [
+      "เป็นมนุษย์ที่ไม่มีพลังเหนือธรรมชาติ",
+      "เป็นมหาเศรษฐีและนักประดิษฐ์",
+      "เป็นหนึ่งในสมาชิก Avengers รุ่นแรก",
+      "สวมชุดเกราะที่สามารถบินได้",
+      "รับบทโดย Robert Downey Jr."
+    ],
+    "answer": "Tony Stark / Iron Man",
+    "reference": "https://marvelcinematicuniverse.fandom.com/wiki/Iron_Man",
+    "image": "https://desqbre.wordpress.com/wp-content/uploads/2013/05/iron-man-3.jpg",
+    "imageCredit": "https://eneagramadelapersonalidad.com/2013/05/03/analisis-de-personalidad-de-tony-stark-iron-man/",
+    "aliases": "",
+    "explanation": ""
+  },
+  {
+    "id": "demo-2",
+    "category": "SPECIAL ITEM",
+    "question": "ไอเท็มพิเศษใดในจักรวาลภาพยนตร์ Marvel ที่มีคุณสมบัติทั้ง 5 ข้อต่อไปนี้?",
+    "clues": [
+      "เป็นสิ่งของที่มีพลังเวทมนตร์",
+      "มีสีแดงเป็นหลัก",
+      "สามารถเคลื่อนไหวได้ด้วยตัวเอง",
+      "ช่วยให้ผู้สวมใส่สามารถบินได้",
+      "เป็นผ้าคลุมที่ Doctor Strange สวมใส่"
+    ],
+    "answer": "Cloak of Levitation",
+    "reference": "https://marvelcinematicuniverse.fandom.com/wiki/Cloak_of_Levitation",
+    "image": "https://i.pinimg.com/originals/b0/e6/e4/b0e6e41bc779645fba252276d0db1dc5.png",
+    "imageCredit": "https://www.pinterest.com/pin/443041682093260137/",
+    "aliases": "",
+    "explanation": ""
+  },
+  {
+    "id": "demo-3",
+    "category": "LOCATION",
+    "question": "สถานที่ใดในจักรวาลภาพยนตร์ Marvel ที่มีคุณสมบัติทั้ง 5 ข้อต่อไปนี้?",
+    "clues": [
+      "ตั้งอยู่บนดาวโลก",
+      "เป็นประเทศในทวีปแอฟริกา",
+      "มีเทคโนโลยีที่ก้าวหน้ามาก",
+      "มีแร่ Vibranium เป็นทรัพยากรสำคัญ",
+      "เป็นบ้านเกิดของ T'Challa หรือ Black Panther"
+    ],
+    "answer": "Wakanda",
+    "reference": "https://marvelcinematicuniverse.fandom.com/wiki/Wakanda",
+    "image": "https://images.fastcompany.com/image/upload/f_webp%2Cc_fit%2Cw_1920%2Cq_auto/wp-cms/uploads/2018/02/p-1-how-hannah-beachler-designed-black-panthers-world-1.jpg",
+    "imageCredit": "https://www.fastcompany.com/90161418/meet-the-designer-who-created-black-panthers-wakanda",
+    "aliases": "",
+    "explanation": ""
+  }
+]

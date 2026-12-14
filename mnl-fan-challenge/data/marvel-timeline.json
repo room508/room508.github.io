@@ -1,0 +1,2202 @@
+[
+  {
+    "id": "MT-001",
+    "level": "easy",
+    "filmId": "iron-man",
+    "title": "Iron Man · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "iron-man-1",
+        "text": "โทนี่สาธิตขีปนาวุธเจริโคในอัฟกานิสถาน",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-3",
+        "text": "โทนี่ใช้ชุดเกราะต้นแบบหนีออกจากถ้ำ",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-4",
+        "text": "โทนี่ประกาศยุติการผลิตอาวุธของบริษัท",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-6",
+        "text": "เปปเปอร์พบหลักฐานว่าโอเบไดอาห์จ้างกลุ่มเท็นริงส์",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-8",
+        "text": "โทนี่ประกาศต่อสื่อว่าตัวเองคือไอรอนแมน",
+        "film": "Iron Man"
+      }
+    ],
+    "explanation": "เจริโคและการถูกจับนำไปสู่ชุดเกราะต้นแบบ หลังกลับบ้านโทนี่ตามรอยอาวุธที่รั่วไหล จนเผชิญหน้ากับโอเบไดอาห์และเปิดเผยตัวตนต่อสื่อ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=iron-man"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-002",
+    "level": "medium",
+    "filmId": "iron-man",
+    "title": "Iron Man · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "iron-man-1",
+        "text": "โทนี่สาธิตขีปนาวุธเจริโคในอัฟกานิสถาน",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-2",
+        "text": "ยินเซนช่วยโทนี่ให้รอดจากสะเก็ดระเบิดในอก",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-4",
+        "text": "โทนี่ประกาศยุติการผลิตอาวุธของบริษัท",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-5",
+        "text": "โทนี่บินไปช่วยชาวเมืองกุลมิรา",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-7",
+        "text": "เปปเปอร์เร่งพลังเตาปฏิกรณ์เพื่อหยุดโอเบไดอาห์",
+        "film": "Iron Man"
+      }
+    ],
+    "explanation": "เจริโคและการถูกจับนำไปสู่ชุดเกราะต้นแบบ หลังกลับบ้านโทนี่ตามรอยอาวุธที่รั่วไหล จนเผชิญหน้ากับโอเบไดอาห์และเปิดเผยตัวตนต่อสื่อ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=iron-man"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-003",
+    "level": "medium",
+    "filmId": "iron-man",
+    "title": "Iron Man · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "iron-man-2",
+        "text": "ยินเซนช่วยโทนี่ให้รอดจากสะเก็ดระเบิดในอก",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-3",
+        "text": "โทนี่ใช้ชุดเกราะต้นแบบหนีออกจากถ้ำ",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-5",
+        "text": "โทนี่บินไปช่วยชาวเมืองกุลมิรา",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-6",
+        "text": "เปปเปอร์พบหลักฐานว่าโอเบไดอาห์จ้างกลุ่มเท็นริงส์",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-8",
+        "text": "โทนี่ประกาศต่อสื่อว่าตัวเองคือไอรอนแมน",
+        "film": "Iron Man"
+      }
+    ],
+    "explanation": "เจริโคและการถูกจับนำไปสู่ชุดเกราะต้นแบบ หลังกลับบ้านโทนี่ตามรอยอาวุธที่รั่วไหล จนเผชิญหน้ากับโอเบไดอาห์และเปิดเผยตัวตนต่อสื่อ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=iron-man"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-004",
+    "level": "hard",
+    "filmId": "iron-man",
+    "title": "Iron Man · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "iron-man-2",
+        "text": "ยินเซนช่วยโทนี่ให้รอดจากสะเก็ดระเบิดในอก",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-4",
+        "text": "โทนี่ประกาศยุติการผลิตอาวุธของบริษัท",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-5",
+        "text": "โทนี่บินไปช่วยชาวเมืองกุลมิรา",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-6",
+        "text": "เปปเปอร์พบหลักฐานว่าโอเบไดอาห์จ้างกลุ่มเท็นริงส์",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-7",
+        "text": "เปปเปอร์เร่งพลังเตาปฏิกรณ์เพื่อหยุดโอเบไดอาห์",
+        "film": "Iron Man"
+      }
+    ],
+    "explanation": "เจริโคและการถูกจับนำไปสู่ชุดเกราะต้นแบบ หลังกลับบ้านโทนี่ตามรอยอาวุธที่รั่วไหล จนเผชิญหน้ากับโอเบไดอาห์และเปิดเผยตัวตนต่อสื่อ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=iron-man"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-005",
+    "level": "easy",
+    "filmId": "iron-man",
+    "title": "Iron Man · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "iron-man-1",
+        "text": "โทนี่สาธิตขีปนาวุธเจริโคในอัฟกานิสถาน",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-2",
+        "text": "ยินเซนช่วยโทนี่ให้รอดจากสะเก็ดระเบิดในอก",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-3",
+        "text": "โทนี่ใช้ชุดเกราะต้นแบบหนีออกจากถ้ำ",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-7",
+        "text": "เปปเปอร์เร่งพลังเตาปฏิกรณ์เพื่อหยุดโอเบไดอาห์",
+        "film": "Iron Man"
+      },
+      {
+        "id": "iron-man-8",
+        "text": "โทนี่ประกาศต่อสื่อว่าตัวเองคือไอรอนแมน",
+        "film": "Iron Man"
+      }
+    ],
+    "explanation": "เจริโคและการถูกจับนำไปสู่ชุดเกราะต้นแบบ หลังกลับบ้านโทนี่ตามรอยอาวุธที่รั่วไหล จนเผชิญหน้ากับโอเบไดอาห์และเปิดเผยตัวตนต่อสื่อ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=iron-man"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-006",
+    "level": "easy",
+    "filmId": "thor",
+    "title": "Thor · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "thor-1",
+        "text": "ยักษ์น้ำแข็งบุกห้องเก็บอาวุธจนพิธีขึ้นครองราชย์ของธอร์ต้องหยุด",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-3",
+        "text": "โอดินริบพลังและเนรเทศธอร์",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-4",
+        "text": "ธอร์ยกค้อนในฐานของชีลด์ไม่ขึ้นและถูกจับ",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-6",
+        "text": "มโยลเนียร์กลับมาหาธอร์และคืนพลังให้เขา",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-8",
+        "text": "ธอร์ทำลายสะพานไบฟรอสต์เพื่อช่วยโยทันไฮม์",
+        "film": "Thor"
+      }
+    ],
+    "explanation": "เหตุวุ่นวายในแอสการ์ดนำไปสู่การเนรเทศธอร์ เขาฟื้นพลังเมื่อยอมสละตัวเอง จากนั้นกลับไปหยุดแผนของโลกิ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=thor"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Thor_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-007",
+    "level": "medium",
+    "filmId": "thor",
+    "title": "Thor · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "thor-1",
+        "text": "ยักษ์น้ำแข็งบุกห้องเก็บอาวุธจนพิธีขึ้นครองราชย์ของธอร์ต้องหยุด",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-2",
+        "text": "ธอร์พาพวกไปเผชิญหน้ากับเลาเฟย์ที่โยทันไฮม์",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-4",
+        "text": "ธอร์ยกค้อนในฐานของชีลด์ไม่ขึ้นและถูกจับ",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-5",
+        "text": "ธอร์เสนอตัวให้เดสทรอยเยอร์ฆ่าเพื่อช่วยชาวเมือง",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-7",
+        "text": "โลกิฆ่าเลาเฟย์ข้างเตียงของโอดิน",
+        "film": "Thor"
+      }
+    ],
+    "explanation": "เหตุวุ่นวายในแอสการ์ดนำไปสู่การเนรเทศธอร์ เขาฟื้นพลังเมื่อยอมสละตัวเอง จากนั้นกลับไปหยุดแผนของโลกิ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=thor"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Thor_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-008",
+    "level": "medium",
+    "filmId": "thor",
+    "title": "Thor · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "thor-2",
+        "text": "ธอร์พาพวกไปเผชิญหน้ากับเลาเฟย์ที่โยทันไฮม์",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-3",
+        "text": "โอดินริบพลังและเนรเทศธอร์",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-5",
+        "text": "ธอร์เสนอตัวให้เดสทรอยเยอร์ฆ่าเพื่อช่วยชาวเมือง",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-6",
+        "text": "มโยลเนียร์กลับมาหาธอร์และคืนพลังให้เขา",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-8",
+        "text": "ธอร์ทำลายสะพานไบฟรอสต์เพื่อช่วยโยทันไฮม์",
+        "film": "Thor"
+      }
+    ],
+    "explanation": "เหตุวุ่นวายในแอสการ์ดนำไปสู่การเนรเทศธอร์ เขาฟื้นพลังเมื่อยอมสละตัวเอง จากนั้นกลับไปหยุดแผนของโลกิ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=thor"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Thor_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-009",
+    "level": "hard",
+    "filmId": "thor",
+    "title": "Thor · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "thor-2",
+        "text": "ธอร์พาพวกไปเผชิญหน้ากับเลาเฟย์ที่โยทันไฮม์",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-4",
+        "text": "ธอร์ยกค้อนในฐานของชีลด์ไม่ขึ้นและถูกจับ",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-5",
+        "text": "ธอร์เสนอตัวให้เดสทรอยเยอร์ฆ่าเพื่อช่วยชาวเมือง",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-6",
+        "text": "มโยลเนียร์กลับมาหาธอร์และคืนพลังให้เขา",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-7",
+        "text": "โลกิฆ่าเลาเฟย์ข้างเตียงของโอดิน",
+        "film": "Thor"
+      }
+    ],
+    "explanation": "เหตุวุ่นวายในแอสการ์ดนำไปสู่การเนรเทศธอร์ เขาฟื้นพลังเมื่อยอมสละตัวเอง จากนั้นกลับไปหยุดแผนของโลกิ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=thor"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Thor_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-010",
+    "level": "easy",
+    "filmId": "thor",
+    "title": "Thor · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "thor-1",
+        "text": "ยักษ์น้ำแข็งบุกห้องเก็บอาวุธจนพิธีขึ้นครองราชย์ของธอร์ต้องหยุด",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-2",
+        "text": "ธอร์พาพวกไปเผชิญหน้ากับเลาเฟย์ที่โยทันไฮม์",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-3",
+        "text": "โอดินริบพลังและเนรเทศธอร์",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-7",
+        "text": "โลกิฆ่าเลาเฟย์ข้างเตียงของโอดิน",
+        "film": "Thor"
+      },
+      {
+        "id": "thor-8",
+        "text": "ธอร์ทำลายสะพานไบฟรอสต์เพื่อช่วยโยทันไฮม์",
+        "film": "Thor"
+      }
+    ],
+    "explanation": "เหตุวุ่นวายในแอสการ์ดนำไปสู่การเนรเทศธอร์ เขาฟื้นพลังเมื่อยอมสละตัวเอง จากนั้นกลับไปหยุดแผนของโลกิ",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=thor"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Thor_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-011",
+    "level": "easy",
+    "filmId": "the-avengers",
+    "title": "The Avengers · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "the-avengers-1",
+        "text": "โลกิยึดเทสเซอแร็กต์จากศูนย์วิจัยของชีลด์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-3",
+        "text": "โลกิยอมจำนนหลังเผชิญหน้ากับสตีฟและโทนี่ที่สตุตการ์ต",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-4",
+        "text": "ธอร์พาโลกิออกจากเครื่องบินของชีลด์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-6",
+        "text": "ฟิวรีใช้การตายของโคลสันกระตุ้นให้ทีมร่วมมือกัน",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-8",
+        "text": "โทนี่พาขีปนาวุธนิวเคลียร์ผ่านประตูมิติ",
+        "film": "The Avengers"
+      }
+    ],
+    "explanation": "การชิงเทสเซอแร็กต์ทำให้ฟิวรีรวบรวมทีม หลังโลกิหลบหนีจากเฮลิแคร์ริเออร์ การปะทะย้ายไปนิวยอร์ก",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-012",
+    "level": "medium",
+    "filmId": "the-avengers",
+    "title": "The Avengers · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "the-avengers-1",
+        "text": "โลกิยึดเทสเซอแร็กต์จากศูนย์วิจัยของชีลด์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-2",
+        "text": "นาตาชาไปชวนบรูซ แบนเนอร์ที่โกลกาตา",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-4",
+        "text": "ธอร์พาโลกิออกจากเครื่องบินของชีลด์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-5",
+        "text": "ลูกน้องโลกิโจมตีเฮลิแคร์ริเออร์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-7",
+        "text": "กองทัพชิทอรีบุกนิวยอร์กผ่านประตูเหนือสตาร์กทาวเวอร์",
+        "film": "The Avengers"
+      }
+    ],
+    "explanation": "การชิงเทสเซอแร็กต์ทำให้ฟิวรีรวบรวมทีม หลังโลกิหลบหนีจากเฮลิแคร์ริเออร์ การปะทะย้ายไปนิวยอร์ก",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-013",
+    "level": "medium",
+    "filmId": "the-avengers",
+    "title": "The Avengers · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "the-avengers-2",
+        "text": "นาตาชาไปชวนบรูซ แบนเนอร์ที่โกลกาตา",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-3",
+        "text": "โลกิยอมจำนนหลังเผชิญหน้ากับสตีฟและโทนี่ที่สตุตการ์ต",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-5",
+        "text": "ลูกน้องโลกิโจมตีเฮลิแคร์ริเออร์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-6",
+        "text": "ฟิวรีใช้การตายของโคลสันกระตุ้นให้ทีมร่วมมือกัน",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-8",
+        "text": "โทนี่พาขีปนาวุธนิวเคลียร์ผ่านประตูมิติ",
+        "film": "The Avengers"
+      }
+    ],
+    "explanation": "การชิงเทสเซอแร็กต์ทำให้ฟิวรีรวบรวมทีม หลังโลกิหลบหนีจากเฮลิแคร์ริเออร์ การปะทะย้ายไปนิวยอร์ก",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-014",
+    "level": "hard",
+    "filmId": "the-avengers",
+    "title": "The Avengers · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "the-avengers-2",
+        "text": "นาตาชาไปชวนบรูซ แบนเนอร์ที่โกลกาตา",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-4",
+        "text": "ธอร์พาโลกิออกจากเครื่องบินของชีลด์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-5",
+        "text": "ลูกน้องโลกิโจมตีเฮลิแคร์ริเออร์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-6",
+        "text": "ฟิวรีใช้การตายของโคลสันกระตุ้นให้ทีมร่วมมือกัน",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-7",
+        "text": "กองทัพชิทอรีบุกนิวยอร์กผ่านประตูเหนือสตาร์กทาวเวอร์",
+        "film": "The Avengers"
+      }
+    ],
+    "explanation": "การชิงเทสเซอแร็กต์ทำให้ฟิวรีรวบรวมทีม หลังโลกิหลบหนีจากเฮลิแคร์ริเออร์ การปะทะย้ายไปนิวยอร์ก",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-015",
+    "level": "easy",
+    "filmId": "the-avengers",
+    "title": "The Avengers · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "the-avengers-1",
+        "text": "โลกิยึดเทสเซอแร็กต์จากศูนย์วิจัยของชีลด์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-2",
+        "text": "นาตาชาไปชวนบรูซ แบนเนอร์ที่โกลกาตา",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-3",
+        "text": "โลกิยอมจำนนหลังเผชิญหน้ากับสตีฟและโทนี่ที่สตุตการ์ต",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-7",
+        "text": "กองทัพชิทอรีบุกนิวยอร์กผ่านประตูเหนือสตาร์กทาวเวอร์",
+        "film": "The Avengers"
+      },
+      {
+        "id": "the-avengers-8",
+        "text": "โทนี่พาขีปนาวุธนิวเคลียร์ผ่านประตูมิติ",
+        "film": "The Avengers"
+      }
+    ],
+    "explanation": "การชิงเทสเซอแร็กต์ทำให้ฟิวรีรวบรวมทีม หลังโลกิหลบหนีจากเฮลิแคร์ริเออร์ การปะทะย้ายไปนิวยอร์ก",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/The_Avengers_(2012_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-016",
+    "level": "easy",
+    "filmId": "captain-america-the-winter-soldier",
+    "title": "Captain America · The Winter Soldier · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "captain-america-the-winter-soldier-1",
+        "text": "สตีฟพบแซม วิลสันระหว่างวิ่งออกกำลังกาย",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-3",
+        "text": "ฟิวรีพาสตีฟไปดูโครงการอินไซต์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-4",
+        "text": "ฟิวรีมอบแฟลชไดรฟ์ให้สตีฟหลังถูกยิงที่อพาร์ตเมนต์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-6",
+        "text": "สตีฟจำได้ว่าวินเทอร์โซลเยอร์คือบัคกี้",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-8",
+        "text": "มาเรีย ฮิลล์สั่งให้เฮลิแคร์ริเออร์ยิงกันเอง",
+        "film": "Captain America · The Winter Soldier"
+      }
+    ],
+    "explanation": "เบาะแสจากภารกิจและแฟลชไดรฟ์เผยว่าไฮดราแทรกซึมชีลด์ ทีมจึงลงมือยึดระบบของเฮลิแคร์ริเออร์",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-the-winter-soldier"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-017",
+    "level": "medium",
+    "filmId": "captain-america-the-winter-soldier",
+    "title": "Captain America · The Winter Soldier · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "captain-america-the-winter-soldier-1",
+        "text": "สตีฟพบแซม วิลสันระหว่างวิ่งออกกำลังกาย",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-2",
+        "text": "สตีฟออกภารกิจชิงตัวประกันจากโจรสลัดของบาทร็อก",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-4",
+        "text": "ฟิวรีมอบแฟลชไดรฟ์ให้สตีฟหลังถูกยิงที่อพาร์ตเมนต์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-5",
+        "text": "สตีฟกับนาตาชาพบอาร์นิม โซลาในระบบคอมพิวเตอร์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-7",
+        "text": "สตีฟและทีมพบว่าฟิวรียังมีชีวิตอยู่ที่เซฟเฮาส์",
+        "film": "Captain America · The Winter Soldier"
+      }
+    ],
+    "explanation": "เบาะแสจากภารกิจและแฟลชไดรฟ์เผยว่าไฮดราแทรกซึมชีลด์ ทีมจึงลงมือยึดระบบของเฮลิแคร์ริเออร์",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-the-winter-soldier"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-018",
+    "level": "medium",
+    "filmId": "captain-america-the-winter-soldier",
+    "title": "Captain America · The Winter Soldier · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "captain-america-the-winter-soldier-2",
+        "text": "สตีฟออกภารกิจชิงตัวประกันจากโจรสลัดของบาทร็อก",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-3",
+        "text": "ฟิวรีพาสตีฟไปดูโครงการอินไซต์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-5",
+        "text": "สตีฟกับนาตาชาพบอาร์นิม โซลาในระบบคอมพิวเตอร์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-6",
+        "text": "สตีฟจำได้ว่าวินเทอร์โซลเยอร์คือบัคกี้",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-8",
+        "text": "มาเรีย ฮิลล์สั่งให้เฮลิแคร์ริเออร์ยิงกันเอง",
+        "film": "Captain America · The Winter Soldier"
+      }
+    ],
+    "explanation": "เบาะแสจากภารกิจและแฟลชไดรฟ์เผยว่าไฮดราแทรกซึมชีลด์ ทีมจึงลงมือยึดระบบของเฮลิแคร์ริเออร์",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-the-winter-soldier"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-019",
+    "level": "hard",
+    "filmId": "captain-america-the-winter-soldier",
+    "title": "Captain America · The Winter Soldier · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "captain-america-the-winter-soldier-2",
+        "text": "สตีฟออกภารกิจชิงตัวประกันจากโจรสลัดของบาทร็อก",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-4",
+        "text": "ฟิวรีมอบแฟลชไดรฟ์ให้สตีฟหลังถูกยิงที่อพาร์ตเมนต์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-5",
+        "text": "สตีฟกับนาตาชาพบอาร์นิม โซลาในระบบคอมพิวเตอร์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-6",
+        "text": "สตีฟจำได้ว่าวินเทอร์โซลเยอร์คือบัคกี้",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-7",
+        "text": "สตีฟและทีมพบว่าฟิวรียังมีชีวิตอยู่ที่เซฟเฮาส์",
+        "film": "Captain America · The Winter Soldier"
+      }
+    ],
+    "explanation": "เบาะแสจากภารกิจและแฟลชไดรฟ์เผยว่าไฮดราแทรกซึมชีลด์ ทีมจึงลงมือยึดระบบของเฮลิแคร์ริเออร์",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-the-winter-soldier"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-020",
+    "level": "hard",
+    "filmId": "captain-america-the-winter-soldier",
+    "title": "Captain America · The Winter Soldier · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "captain-america-the-winter-soldier-1",
+        "text": "สตีฟพบแซม วิลสันระหว่างวิ่งออกกำลังกาย",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-2",
+        "text": "สตีฟออกภารกิจชิงตัวประกันจากโจรสลัดของบาทร็อก",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-3",
+        "text": "ฟิวรีพาสตีฟไปดูโครงการอินไซต์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-7",
+        "text": "สตีฟและทีมพบว่าฟิวรียังมีชีวิตอยู่ที่เซฟเฮาส์",
+        "film": "Captain America · The Winter Soldier"
+      },
+      {
+        "id": "captain-america-the-winter-soldier-8",
+        "text": "มาเรีย ฮิลล์สั่งให้เฮลิแคร์ริเออร์ยิงกันเอง",
+        "film": "Captain America · The Winter Soldier"
+      }
+    ],
+    "explanation": "เบาะแสจากภารกิจและแฟลชไดรฟ์เผยว่าไฮดราแทรกซึมชีลด์ ทีมจึงลงมือยึดระบบของเฮลิแคร์ริเออร์",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-the-winter-soldier"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_The_Winter_Soldier#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-021",
+    "level": "easy",
+    "filmId": "guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "guardians-of-the-galaxy-1",
+        "text": "ปีเตอร์ ควิลล์ชิงออร์บจากดาวมอแรก",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-3",
+        "text": "กลุ่มของควิลล์ถูกส่งเข้าเรือนจำไคล์น",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-4",
+        "text": "กลุ่มของควิลล์หนีออกจากเรือนจำไคล์น",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-6",
+        "text": "ควิลล์ติดต่อยอนดูเพื่อช่วยกาโมราที่ลอยอยู่ในอวกาศ",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-8",
+        "text": "ควิลล์กับทีมส่งมอบศิลาจริงให้โนวาคอร์ปส์",
+        "film": "Guardians of the Galaxy"
+      }
+    ],
+    "explanation": "ออร์บพาควิลล์จากมอแรกไปแซนดาร์และไคล์น หลังหนีออกมา ทีมรู้ว่าออร์บมีอินฟินิตี้สโตนและสกัดโรแนนก่อนส่งมอบศิลา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-022",
+    "level": "medium",
+    "filmId": "guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "guardians-of-the-galaxy-1",
+        "text": "ปีเตอร์ ควิลล์ชิงออร์บจากดาวมอแรก",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-2",
+        "text": "โนวาคอร์ปส์จับควิลล์และพวกบนแซนดาร์",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-4",
+        "text": "กลุ่มของควิลล์หนีออกจากเรือนจำไคล์น",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-5",
+        "text": "คอลเลกเตอร์เปิดออร์บให้เห็นอินฟินิตี้สโตน",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-7",
+        "text": "ควิลล์ชวนโรแนนเต้นเพื่อเบี่ยงเบนความสนใจ",
+        "film": "Guardians of the Galaxy"
+      }
+    ],
+    "explanation": "ออร์บพาควิลล์จากมอแรกไปแซนดาร์และไคล์น หลังหนีออกมา ทีมรู้ว่าออร์บมีอินฟินิตี้สโตนและสกัดโรแนนก่อนส่งมอบศิลา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-023",
+    "level": "medium",
+    "filmId": "guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "guardians-of-the-galaxy-2",
+        "text": "โนวาคอร์ปส์จับควิลล์และพวกบนแซนดาร์",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-3",
+        "text": "กลุ่มของควิลล์ถูกส่งเข้าเรือนจำไคล์น",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-5",
+        "text": "คอลเลกเตอร์เปิดออร์บให้เห็นอินฟินิตี้สโตน",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-6",
+        "text": "ควิลล์ติดต่อยอนดูเพื่อช่วยกาโมราที่ลอยอยู่ในอวกาศ",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-8",
+        "text": "ควิลล์กับทีมส่งมอบศิลาจริงให้โนวาคอร์ปส์",
+        "film": "Guardians of the Galaxy"
+      }
+    ],
+    "explanation": "ออร์บพาควิลล์จากมอแรกไปแซนดาร์และไคล์น หลังหนีออกมา ทีมรู้ว่าออร์บมีอินฟินิตี้สโตนและสกัดโรแนนก่อนส่งมอบศิลา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-024",
+    "level": "hard",
+    "filmId": "guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "guardians-of-the-galaxy-2",
+        "text": "โนวาคอร์ปส์จับควิลล์และพวกบนแซนดาร์",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-4",
+        "text": "กลุ่มของควิลล์หนีออกจากเรือนจำไคล์น",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-5",
+        "text": "คอลเลกเตอร์เปิดออร์บให้เห็นอินฟินิตี้สโตน",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-6",
+        "text": "ควิลล์ติดต่อยอนดูเพื่อช่วยกาโมราที่ลอยอยู่ในอวกาศ",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-7",
+        "text": "ควิลล์ชวนโรแนนเต้นเพื่อเบี่ยงเบนความสนใจ",
+        "film": "Guardians of the Galaxy"
+      }
+    ],
+    "explanation": "ออร์บพาควิลล์จากมอแรกไปแซนดาร์และไคล์น หลังหนีออกมา ทีมรู้ว่าออร์บมีอินฟินิตี้สโตนและสกัดโรแนนก่อนส่งมอบศิลา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-025",
+    "level": "easy",
+    "filmId": "guardians-of-the-galaxy",
+    "title": "Guardians of the Galaxy · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "guardians-of-the-galaxy-1",
+        "text": "ปีเตอร์ ควิลล์ชิงออร์บจากดาวมอแรก",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-2",
+        "text": "โนวาคอร์ปส์จับควิลล์และพวกบนแซนดาร์",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-3",
+        "text": "กลุ่มของควิลล์ถูกส่งเข้าเรือนจำไคล์น",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-7",
+        "text": "ควิลล์ชวนโรแนนเต้นเพื่อเบี่ยงเบนความสนใจ",
+        "film": "Guardians of the Galaxy"
+      },
+      {
+        "id": "guardians-of-the-galaxy-8",
+        "text": "ควิลล์กับทีมส่งมอบศิลาจริงให้โนวาคอร์ปส์",
+        "film": "Guardians of the Galaxy"
+      }
+    ],
+    "explanation": "ออร์บพาควิลล์จากมอแรกไปแซนดาร์และไคล์น หลังหนีออกมา ทีมรู้ว่าออร์บมีอินฟินิตี้สโตนและสกัดโรแนนก่อนส่งมอบศิลา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=guardians-of-the-galaxy"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-026",
+    "level": "easy",
+    "filmId": "avengers-age-of-ultron",
+    "title": "Avengers · Age of Ultron · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "avengers-age-of-ultron-1",
+        "text": "ทีมอเวนเจอร์สบุกฐานไฮดราในโซโคเวียและจับสตรัคเกอร์",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-3",
+        "text": "อัลตรอนโจมตีอเวนเจอร์สที่สำนักงานใหญ่หลังงานเลี้ยง",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-4",
+        "text": "แวนด้าทำให้ฮัลค์อาละวาดจนโทนี่เรียกชุดเกราะเวโรนิกา",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-6",
+        "text": "อเวนเจอร์สชิงร่างสังเคราะห์ของอัลตรอนในโซล",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-8",
+        "text": "อัลตรอนยกเมืองในโซโคเวียขึ้นจากพื้น",
+        "film": "Avengers · Age of Ultron"
+      }
+    ],
+    "explanation": "ทีมได้คทามาจากไฮดราก่อนเกิดอัลตรอน การตามหาอัลตรอนพาไปสู่การชิงร่างสังเคราะห์และศึกครั้งสุดท้ายที่โซโคเวีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-age-of-ultron"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-027",
+    "level": "medium",
+    "filmId": "avengers-age-of-ultron",
+    "title": "Avengers · Age of Ultron · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "avengers-age-of-ultron-1",
+        "text": "ทีมอเวนเจอร์สบุกฐานไฮดราในโซโคเวียและจับสตรัคเกอร์",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-2",
+        "text": "โทนี่กับบรูซทดลองใช้ปัญญาประดิษฐ์ในคทาของโลกิสร้างอัลตรอน",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-4",
+        "text": "แวนด้าทำให้ฮัลค์อาละวาดจนโทนี่เรียกชุดเกราะเวโรนิกา",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-5",
+        "text": "ทีมอเวนเจอร์สหลบไปที่บ้านไร่ของคลินต์",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-7",
+        "text": "วิชันฟื้นขึ้นมาหลังธอร์ใช้สายฟ้ากระตุ้นร่าง",
+        "film": "Avengers · Age of Ultron"
+      }
+    ],
+    "explanation": "ทีมได้คทามาจากไฮดราก่อนเกิดอัลตรอน การตามหาอัลตรอนพาไปสู่การชิงร่างสังเคราะห์และศึกครั้งสุดท้ายที่โซโคเวีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-age-of-ultron"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-028",
+    "level": "medium",
+    "filmId": "avengers-age-of-ultron",
+    "title": "Avengers · Age of Ultron · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "avengers-age-of-ultron-2",
+        "text": "โทนี่กับบรูซทดลองใช้ปัญญาประดิษฐ์ในคทาของโลกิสร้างอัลตรอน",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-3",
+        "text": "อัลตรอนโจมตีอเวนเจอร์สที่สำนักงานใหญ่หลังงานเลี้ยง",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-5",
+        "text": "ทีมอเวนเจอร์สหลบไปที่บ้านไร่ของคลินต์",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-6",
+        "text": "อเวนเจอร์สชิงร่างสังเคราะห์ของอัลตรอนในโซล",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-8",
+        "text": "อัลตรอนยกเมืองในโซโคเวียขึ้นจากพื้น",
+        "film": "Avengers · Age of Ultron"
+      }
+    ],
+    "explanation": "ทีมได้คทามาจากไฮดราก่อนเกิดอัลตรอน การตามหาอัลตรอนพาไปสู่การชิงร่างสังเคราะห์และศึกครั้งสุดท้ายที่โซโคเวีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-age-of-ultron"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-029",
+    "level": "hard",
+    "filmId": "avengers-age-of-ultron",
+    "title": "Avengers · Age of Ultron · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "avengers-age-of-ultron-2",
+        "text": "โทนี่กับบรูซทดลองใช้ปัญญาประดิษฐ์ในคทาของโลกิสร้างอัลตรอน",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-4",
+        "text": "แวนด้าทำให้ฮัลค์อาละวาดจนโทนี่เรียกชุดเกราะเวโรนิกา",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-5",
+        "text": "ทีมอเวนเจอร์สหลบไปที่บ้านไร่ของคลินต์",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-6",
+        "text": "อเวนเจอร์สชิงร่างสังเคราะห์ของอัลตรอนในโซล",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-7",
+        "text": "วิชันฟื้นขึ้นมาหลังธอร์ใช้สายฟ้ากระตุ้นร่าง",
+        "film": "Avengers · Age of Ultron"
+      }
+    ],
+    "explanation": "ทีมได้คทามาจากไฮดราก่อนเกิดอัลตรอน การตามหาอัลตรอนพาไปสู่การชิงร่างสังเคราะห์และศึกครั้งสุดท้ายที่โซโคเวีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-age-of-ultron"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-030",
+    "level": "hard",
+    "filmId": "avengers-age-of-ultron",
+    "title": "Avengers · Age of Ultron · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "avengers-age-of-ultron-1",
+        "text": "ทีมอเวนเจอร์สบุกฐานไฮดราในโซโคเวียและจับสตรัคเกอร์",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-2",
+        "text": "โทนี่กับบรูซทดลองใช้ปัญญาประดิษฐ์ในคทาของโลกิสร้างอัลตรอน",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-3",
+        "text": "อัลตรอนโจมตีอเวนเจอร์สที่สำนักงานใหญ่หลังงานเลี้ยง",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-7",
+        "text": "วิชันฟื้นขึ้นมาหลังธอร์ใช้สายฟ้ากระตุ้นร่าง",
+        "film": "Avengers · Age of Ultron"
+      },
+      {
+        "id": "avengers-age-of-ultron-8",
+        "text": "อัลตรอนยกเมืองในโซโคเวียขึ้นจากพื้น",
+        "film": "Avengers · Age of Ultron"
+      }
+    ],
+    "explanation": "ทีมได้คทามาจากไฮดราก่อนเกิดอัลตรอน การตามหาอัลตรอนพาไปสู่การชิงร่างสังเคราะห์และศึกครั้งสุดท้ายที่โซโคเวีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-age-of-ultron"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-031",
+    "level": "easy",
+    "filmId": "captain-america-civil-war",
+    "title": "Captain America · Civil War · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "captain-america-civil-war-1",
+        "text": "แวนด้าเบี่ยงแรงระเบิดของรัมโลว์พลาดในลากอส",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-3",
+        "text": "ระเบิดที่การประชุมในเวียนนาคร่าชีวิตกษัตริย์ทีชากา",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-4",
+        "text": "ซีโมใช้รหัสไฮดราทำให้บัคกี้คลุ้มคลั่งในที่คุมตัว",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-6",
+        "text": "ซีโมเปิดภาพการตายของพ่อแม่โทนี่ให้ทั้งสามคนดูที่ไซบีเรีย",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-8",
+        "text": "บัคกี้เลือกกลับเข้าแช่แข็งในวากานดา",
+        "film": "Captain America · Civil War"
+      }
+    ],
+    "explanation": "เหตุที่ลากอสนำไปสู่ข้อตกลงโซโคเวีย การใส่ร้ายบัคกี้ทำให้ทีมแตกกัน ก่อนที่ซีโมจะเปิดหลักฐานที่ไซบีเรีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-civil-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-032",
+    "level": "medium",
+    "filmId": "captain-america-civil-war",
+    "title": "Captain America · Civil War · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "captain-america-civil-war-1",
+        "text": "แวนด้าเบี่ยงแรงระเบิดของรัมโลว์พลาดในลากอส",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-2",
+        "text": "รอสส์เสนอข้อตกลงโซโคเวียต่ออเวนเจอร์ส",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-4",
+        "text": "ซีโมใช้รหัสไฮดราทำให้บัคกี้คลุ้มคลั่งในที่คุมตัว",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-5",
+        "text": "อเวนเจอร์สสองฝ่ายปะทะกันที่สนามบินไลพ์ซิก",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-7",
+        "text": "โทนี่บอกว่าโล่เป็นของที่พ่อเขาทำไว้และสตีฟทิ้งโล่ลง",
+        "film": "Captain America · Civil War"
+      }
+    ],
+    "explanation": "เหตุที่ลากอสนำไปสู่ข้อตกลงโซโคเวีย การใส่ร้ายบัคกี้ทำให้ทีมแตกกัน ก่อนที่ซีโมจะเปิดหลักฐานที่ไซบีเรีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-civil-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-033",
+    "level": "medium",
+    "filmId": "captain-america-civil-war",
+    "title": "Captain America · Civil War · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "captain-america-civil-war-2",
+        "text": "รอสส์เสนอข้อตกลงโซโคเวียต่ออเวนเจอร์ส",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-3",
+        "text": "ระเบิดที่การประชุมในเวียนนาคร่าชีวิตกษัตริย์ทีชากา",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-5",
+        "text": "อเวนเจอร์สสองฝ่ายปะทะกันที่สนามบินไลพ์ซิก",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-6",
+        "text": "ซีโมเปิดภาพการตายของพ่อแม่โทนี่ให้ทั้งสามคนดูที่ไซบีเรีย",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-8",
+        "text": "บัคกี้เลือกกลับเข้าแช่แข็งในวากานดา",
+        "film": "Captain America · Civil War"
+      }
+    ],
+    "explanation": "เหตุที่ลากอสนำไปสู่ข้อตกลงโซโคเวีย การใส่ร้ายบัคกี้ทำให้ทีมแตกกัน ก่อนที่ซีโมจะเปิดหลักฐานที่ไซบีเรีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-civil-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-034",
+    "level": "hard",
+    "filmId": "captain-america-civil-war",
+    "title": "Captain America · Civil War · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "captain-america-civil-war-2",
+        "text": "รอสส์เสนอข้อตกลงโซโคเวียต่ออเวนเจอร์ส",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-4",
+        "text": "ซีโมใช้รหัสไฮดราทำให้บัคกี้คลุ้มคลั่งในที่คุมตัว",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-5",
+        "text": "อเวนเจอร์สสองฝ่ายปะทะกันที่สนามบินไลพ์ซิก",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-6",
+        "text": "ซีโมเปิดภาพการตายของพ่อแม่โทนี่ให้ทั้งสามคนดูที่ไซบีเรีย",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-7",
+        "text": "โทนี่บอกว่าโล่เป็นของที่พ่อเขาทำไว้และสตีฟทิ้งโล่ลง",
+        "film": "Captain America · Civil War"
+      }
+    ],
+    "explanation": "เหตุที่ลากอสนำไปสู่ข้อตกลงโซโคเวีย การใส่ร้ายบัคกี้ทำให้ทีมแตกกัน ก่อนที่ซีโมจะเปิดหลักฐานที่ไซบีเรีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-civil-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-035",
+    "level": "hard",
+    "filmId": "captain-america-civil-war",
+    "title": "Captain America · Civil War · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "captain-america-civil-war-1",
+        "text": "แวนด้าเบี่ยงแรงระเบิดของรัมโลว์พลาดในลากอส",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-2",
+        "text": "รอสส์เสนอข้อตกลงโซโคเวียต่ออเวนเจอร์ส",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-3",
+        "text": "ระเบิดที่การประชุมในเวียนนาคร่าชีวิตกษัตริย์ทีชากา",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-7",
+        "text": "โทนี่บอกว่าโล่เป็นของที่พ่อเขาทำไว้และสตีฟทิ้งโล่ลง",
+        "film": "Captain America · Civil War"
+      },
+      {
+        "id": "captain-america-civil-war-8",
+        "text": "บัคกี้เลือกกลับเข้าแช่แข็งในวากานดา",
+        "film": "Captain America · Civil War"
+      }
+    ],
+    "explanation": "เหตุที่ลากอสนำไปสู่ข้อตกลงโซโคเวีย การใส่ร้ายบัคกี้ทำให้ทีมแตกกัน ก่อนที่ซีโมจะเปิดหลักฐานที่ไซบีเรีย",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=captain-america-civil-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Captain_America:_Civil_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-036",
+    "level": "easy",
+    "filmId": "doctor-strange",
+    "title": "Doctor Strange · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "doctor-strange-1",
+        "text": "เคซิเลียสขโมยหน้าหนังสือของดิแอนเชียนต์วัน",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-3",
+        "text": "แพงบอร์นบอกให้สเตรนจ์ไปคามาร์ทาจ",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-4",
+        "text": "ดิแอนเชียนต์วันทำให้สเตรนจ์สัมผัสมิติอื่นครั้งแรก",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-6",
+        "text": "สเตรนจ์ต่อสู้กับเคซิเลียสที่แซงก์ทัมในนิวยอร์กและได้รับความช่วยเหลือจากผ้าคลุมลอยตัว",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-8",
+        "text": "ดอร์มัมมูยอมรับข้อตกลงของสเตรนจ์และถอนตัวจากโลก",
+        "film": "Doctor Strange"
+      }
+    ],
+    "explanation": "อุบัติเหตุผลักดันให้สเตรนจ์ไปคามาร์ทาจ สิ่งที่เรียนรู้ที่นั่นช่วยให้เขารอดจากการโจมตีและต่อรองกับดอร์มัมมูได้",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=doctor-strange-2016"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-037",
+    "level": "medium",
+    "filmId": "doctor-strange",
+    "title": "Doctor Strange · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "doctor-strange-1",
+        "text": "เคซิเลียสขโมยหน้าหนังสือของดิแอนเชียนต์วัน",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-2",
+        "text": "สตีเฟน สเตรนจ์ประสบอุบัติเหตุจนมือบาดเจ็บสาหัส",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-4",
+        "text": "ดิแอนเชียนต์วันทำให้สเตรนจ์สัมผัสมิติอื่นครั้งแรก",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-5",
+        "text": "สเตรนจ์ทดลองใช้ดวงตาแห่งอากามอตโตบิดเวลา",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-7",
+        "text": "สเตรนจ์ให้คริสตินช่วยรักษาที่โรงพยาบาลหลังถูกแทง",
+        "film": "Doctor Strange"
+      }
+    ],
+    "explanation": "อุบัติเหตุผลักดันให้สเตรนจ์ไปคามาร์ทาจ สิ่งที่เรียนรู้ที่นั่นช่วยให้เขารอดจากการโจมตีและต่อรองกับดอร์มัมมูได้",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=doctor-strange-2016"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-038",
+    "level": "medium",
+    "filmId": "doctor-strange",
+    "title": "Doctor Strange · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "doctor-strange-2",
+        "text": "สตีเฟน สเตรนจ์ประสบอุบัติเหตุจนมือบาดเจ็บสาหัส",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-3",
+        "text": "แพงบอร์นบอกให้สเตรนจ์ไปคามาร์ทาจ",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-5",
+        "text": "สเตรนจ์ทดลองใช้ดวงตาแห่งอากามอตโตบิดเวลา",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-6",
+        "text": "สเตรนจ์ต่อสู้กับเคซิเลียสที่แซงก์ทัมในนิวยอร์กและได้รับความช่วยเหลือจากผ้าคลุมลอยตัว",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-8",
+        "text": "ดอร์มัมมูยอมรับข้อตกลงของสเตรนจ์และถอนตัวจากโลก",
+        "film": "Doctor Strange"
+      }
+    ],
+    "explanation": "อุบัติเหตุผลักดันให้สเตรนจ์ไปคามาร์ทาจ สิ่งที่เรียนรู้ที่นั่นช่วยให้เขารอดจากการโจมตีและต่อรองกับดอร์มัมมูได้",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=doctor-strange-2016"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-039",
+    "level": "hard",
+    "filmId": "doctor-strange",
+    "title": "Doctor Strange · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "doctor-strange-2",
+        "text": "สตีเฟน สเตรนจ์ประสบอุบัติเหตุจนมือบาดเจ็บสาหัส",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-4",
+        "text": "ดิแอนเชียนต์วันทำให้สเตรนจ์สัมผัสมิติอื่นครั้งแรก",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-5",
+        "text": "สเตรนจ์ทดลองใช้ดวงตาแห่งอากามอตโตบิดเวลา",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-6",
+        "text": "สเตรนจ์ต่อสู้กับเคซิเลียสที่แซงก์ทัมในนิวยอร์กและได้รับความช่วยเหลือจากผ้าคลุมลอยตัว",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-7",
+        "text": "สเตรนจ์ให้คริสตินช่วยรักษาที่โรงพยาบาลหลังถูกแทง",
+        "film": "Doctor Strange"
+      }
+    ],
+    "explanation": "อุบัติเหตุผลักดันให้สเตรนจ์ไปคามาร์ทาจ สิ่งที่เรียนรู้ที่นั่นช่วยให้เขารอดจากการโจมตีและต่อรองกับดอร์มัมมูได้",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=doctor-strange-2016"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-040",
+    "level": "hard",
+    "filmId": "doctor-strange",
+    "title": "Doctor Strange · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "doctor-strange-1",
+        "text": "เคซิเลียสขโมยหน้าหนังสือของดิแอนเชียนต์วัน",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-2",
+        "text": "สตีเฟน สเตรนจ์ประสบอุบัติเหตุจนมือบาดเจ็บสาหัส",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-3",
+        "text": "แพงบอร์นบอกให้สเตรนจ์ไปคามาร์ทาจ",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-7",
+        "text": "สเตรนจ์ให้คริสตินช่วยรักษาที่โรงพยาบาลหลังถูกแทง",
+        "film": "Doctor Strange"
+      },
+      {
+        "id": "doctor-strange-8",
+        "text": "ดอร์มัมมูยอมรับข้อตกลงของสเตรนจ์และถอนตัวจากโลก",
+        "film": "Doctor Strange"
+      }
+    ],
+    "explanation": "อุบัติเหตุผลักดันให้สเตรนจ์ไปคามาร์ทาจ สิ่งที่เรียนรู้ที่นั่นช่วยให้เขารอดจากการโจมตีและต่อรองกับดอร์มัมมูได้",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=doctor-strange-2016"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Doctor_Strange_(2016_film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-041",
+    "level": "easy",
+    "filmId": "black-panther",
+    "title": "Black Panther · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "black-panther-1",
+        "text": "ทีชัลลากับโอโคเยพานาเคียออกจากภารกิจลับ",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-3",
+        "text": "ทีชัลลาและทีมเดินทางไปปูซานเพื่อจับคลอว์",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-4",
+        "text": "เอเวอเร็ตต์ รอสส์ถูกยิงขณะช่วยนาเคียและถูกพาไปวากานดา",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-6",
+        "text": "คิลมองเกอร์ชนะการประลองและโยนทีชัลลาลงน้ำตก",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-8",
+        "text": "ทีชัลลาพาคิลมองเกอร์ที่บาดเจ็บสาหัสไปดูพระอาทิตย์ตก",
+        "film": "Black Panther"
+      }
+    ],
+    "explanation": "ทีชัลลาขึ้นครองบัลลังก์และตามจับคลอว์ คิลมองเกอร์ท้าชิงอำนาจก่อนที่ทีชัลลาจะได้รับความช่วยเหลือและกลับมาปกป้องวากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=black-panther"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-042",
+    "level": "medium",
+    "filmId": "black-panther",
+    "title": "Black Panther · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "black-panther-1",
+        "text": "ทีชัลลากับโอโคเยพานาเคียออกจากภารกิจลับ",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-2",
+        "text": "ทีชัลลาชนะเอ็มบากูในการประลองชิงบัลลังก์",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-4",
+        "text": "เอเวอเร็ตต์ รอสส์ถูกยิงขณะช่วยนาเคียและถูกพาไปวากานดา",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-5",
+        "text": "คิลมองเกอร์เปิดเผยว่าตัวเองคือเอ็นจาดากาต่อหน้าผู้อาวุโส",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-7",
+        "text": "นาเคียใช้สมุนไพรรูปหัวใจช่วยทีชัลลาที่จาบารี",
+        "film": "Black Panther"
+      }
+    ],
+    "explanation": "ทีชัลลาขึ้นครองบัลลังก์และตามจับคลอว์ คิลมองเกอร์ท้าชิงอำนาจก่อนที่ทีชัลลาจะได้รับความช่วยเหลือและกลับมาปกป้องวากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=black-panther"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-043",
+    "level": "medium",
+    "filmId": "black-panther",
+    "title": "Black Panther · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "black-panther-2",
+        "text": "ทีชัลลาชนะเอ็มบากูในการประลองชิงบัลลังก์",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-3",
+        "text": "ทีชัลลาและทีมเดินทางไปปูซานเพื่อจับคลอว์",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-5",
+        "text": "คิลมองเกอร์เปิดเผยว่าตัวเองคือเอ็นจาดากาต่อหน้าผู้อาวุโส",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-6",
+        "text": "คิลมองเกอร์ชนะการประลองและโยนทีชัลลาลงน้ำตก",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-8",
+        "text": "ทีชัลลาพาคิลมองเกอร์ที่บาดเจ็บสาหัสไปดูพระอาทิตย์ตก",
+        "film": "Black Panther"
+      }
+    ],
+    "explanation": "ทีชัลลาขึ้นครองบัลลังก์และตามจับคลอว์ คิลมองเกอร์ท้าชิงอำนาจก่อนที่ทีชัลลาจะได้รับความช่วยเหลือและกลับมาปกป้องวากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=black-panther"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-044",
+    "level": "hard",
+    "filmId": "black-panther",
+    "title": "Black Panther · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "black-panther-2",
+        "text": "ทีชัลลาชนะเอ็มบากูในการประลองชิงบัลลังก์",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-4",
+        "text": "เอเวอเร็ตต์ รอสส์ถูกยิงขณะช่วยนาเคียและถูกพาไปวากานดา",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-5",
+        "text": "คิลมองเกอร์เปิดเผยว่าตัวเองคือเอ็นจาดากาต่อหน้าผู้อาวุโส",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-6",
+        "text": "คิลมองเกอร์ชนะการประลองและโยนทีชัลลาลงน้ำตก",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-7",
+        "text": "นาเคียใช้สมุนไพรรูปหัวใจช่วยทีชัลลาที่จาบารี",
+        "film": "Black Panther"
+      }
+    ],
+    "explanation": "ทีชัลลาขึ้นครองบัลลังก์และตามจับคลอว์ คิลมองเกอร์ท้าชิงอำนาจก่อนที่ทีชัลลาจะได้รับความช่วยเหลือและกลับมาปกป้องวากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=black-panther"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-045",
+    "level": "easy",
+    "filmId": "black-panther",
+    "title": "Black Panther · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "black-panther-1",
+        "text": "ทีชัลลากับโอโคเยพานาเคียออกจากภารกิจลับ",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-2",
+        "text": "ทีชัลลาชนะเอ็มบากูในการประลองชิงบัลลังก์",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-3",
+        "text": "ทีชัลลาและทีมเดินทางไปปูซานเพื่อจับคลอว์",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-7",
+        "text": "นาเคียใช้สมุนไพรรูปหัวใจช่วยทีชัลลาที่จาบารี",
+        "film": "Black Panther"
+      },
+      {
+        "id": "black-panther-8",
+        "text": "ทีชัลลาพาคิลมองเกอร์ที่บาดเจ็บสาหัสไปดูพระอาทิตย์ตก",
+        "film": "Black Panther"
+      }
+    ],
+    "explanation": "ทีชัลลาขึ้นครองบัลลังก์และตามจับคลอว์ คิลมองเกอร์ท้าชิงอำนาจก่อนที่ทีชัลลาจะได้รับความช่วยเหลือและกลับมาปกป้องวากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=black-panther"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Black_Panther_(film)#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-046",
+    "level": "easy",
+    "filmId": "avengers-infinity-war",
+    "title": "Avengers · Infinity War · เหตุการณ์สำคัญ",
+    "events": [
+      {
+        "id": "avengers-infinity-war-1",
+        "text": "ไฮม์ดัลส่งฮัลค์ไปโลกด้วยไบฟรอสต์",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-3",
+        "text": "อีโบนี มอว์จับด็อกเตอร์สเตรนจ์ขึ้นยาน",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-4",
+        "text": "โทนี่กับปีเตอร์ช่วยสเตรนจ์ออกจากการคุมตัวของมอว์",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-6",
+        "text": "สเตรนจ์ยอมมอบไทม์สโตนเพื่อไว้ชีวิตโทนี่",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-8",
+        "text": "ธานอสดีดนิ้วหลังรวบรวมอัญมณีครบ",
+        "film": "Avengers · Infinity War"
+      }
+    ],
+    "explanation": "คำเตือนของบรูซนำไปสู่การต่อสู้เพื่อปกป้องไทม์สโตน เหตุการณ์บนไททันเกิดก่อนที่ธานอสจะใช้อัญมณีเม็ดนั้นที่วากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-infinity-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-047",
+    "level": "medium",
+    "filmId": "avengers-infinity-war",
+    "title": "Avengers · Infinity War · เบาะแสระหว่างทาง",
+    "events": [
+      {
+        "id": "avengers-infinity-war-1",
+        "text": "ไฮม์ดัลส่งฮัลค์ไปโลกด้วยไบฟรอสต์",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-2",
+        "text": "บรูซไปถึงแซงก์ทัมในนิวยอร์กและเตือนเรื่องธานอส",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-4",
+        "text": "โทนี่กับปีเตอร์ช่วยสเตรนจ์ออกจากการคุมตัวของมอว์",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-5",
+        "text": "สเตรนจ์ดูอนาคตกว่าสิบสี่ล้านแบบบนไททัน",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-7",
+        "text": "ธานอสย้อนเวลาที่วากานดาแล้วชิงมายด์สโตนจากวิชัน",
+        "film": "Avengers · Infinity War"
+      }
+    ],
+    "explanation": "คำเตือนของบรูซนำไปสู่การต่อสู้เพื่อปกป้องไทม์สโตน เหตุการณ์บนไททันเกิดก่อนที่ธานอสจะใช้อัญมณีเม็ดนั้นที่วากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-infinity-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-048",
+    "level": "medium",
+    "filmId": "avengers-infinity-war",
+    "title": "Avengers · Infinity War · จุดเปลี่ยน",
+    "events": [
+      {
+        "id": "avengers-infinity-war-2",
+        "text": "บรูซไปถึงแซงก์ทัมในนิวยอร์กและเตือนเรื่องธานอส",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-3",
+        "text": "อีโบนี มอว์จับด็อกเตอร์สเตรนจ์ขึ้นยาน",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-5",
+        "text": "สเตรนจ์ดูอนาคตกว่าสิบสี่ล้านแบบบนไททัน",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-6",
+        "text": "สเตรนจ์ยอมมอบไทม์สโตนเพื่อไว้ชีวิตโทนี่",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-8",
+        "text": "ธานอสดีดนิ้วหลังรวบรวมอัญมณีครบ",
+        "film": "Avengers · Infinity War"
+      }
+    ],
+    "explanation": "คำเตือนของบรูซนำไปสู่การต่อสู้เพื่อปกป้องไทม์สโตน เหตุการณ์บนไททันเกิดก่อนที่ธานอสจะใช้อัญมณีเม็ดนั้นที่วากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-infinity-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-049",
+    "level": "hard",
+    "filmId": "avengers-infinity-war",
+    "title": "Avengers · Infinity War · รายละเอียดในเรื่อง",
+    "events": [
+      {
+        "id": "avengers-infinity-war-2",
+        "text": "บรูซไปถึงแซงก์ทัมในนิวยอร์กและเตือนเรื่องธานอส",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-4",
+        "text": "โทนี่กับปีเตอร์ช่วยสเตรนจ์ออกจากการคุมตัวของมอว์",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-5",
+        "text": "สเตรนจ์ดูอนาคตกว่าสิบสี่ล้านแบบบนไททัน",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-6",
+        "text": "สเตรนจ์ยอมมอบไทม์สโตนเพื่อไว้ชีวิตโทนี่",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-7",
+        "text": "ธานอสย้อนเวลาที่วากานดาแล้วชิงมายด์สโตนจากวิชัน",
+        "film": "Avengers · Infinity War"
+      }
+    ],
+    "explanation": "คำเตือนของบรูซนำไปสู่การต่อสู้เพื่อปกป้องไทม์สโตน เหตุการณ์บนไททันเกิดก่อนที่ธานอสจะใช้อัญมณีเม็ดนั้นที่วากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-infinity-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot"
+      }
+    ]
+  },
+  {
+    "id": "MT-050",
+    "level": "hard",
+    "filmId": "avengers-infinity-war",
+    "title": "Avengers · Infinity War · ต้นเรื่องถึงบทสรุป",
+    "events": [
+      {
+        "id": "avengers-infinity-war-1",
+        "text": "ไฮม์ดัลส่งฮัลค์ไปโลกด้วยไบฟรอสต์",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-2",
+        "text": "บรูซไปถึงแซงก์ทัมในนิวยอร์กและเตือนเรื่องธานอส",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-3",
+        "text": "อีโบนี มอว์จับด็อกเตอร์สเตรนจ์ขึ้นยาน",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-7",
+        "text": "ธานอสย้อนเวลาที่วากานดาแล้วชิงมายด์สโตนจากวิชัน",
+        "film": "Avengers · Infinity War"
+      },
+      {
+        "id": "avengers-infinity-war-8",
+        "text": "ธานอสดีดนิ้วหลังรวบรวมอัญมณีครบ",
+        "film": "Avengers · Infinity War"
+      }
+    ],
+    "explanation": "คำเตือนของบรูซนำไปสู่การต่อสู้เพื่อปกป้องไทม์สโตน เหตุการณ์บนไททันเกิดก่อนที่ธานอสจะใช้อัญมณีเม็ดนั้นที่วากานดา",
+    "sources": [
+      {
+        "label": "บทถอดเสียงฉบับภาพยนตร์",
+        "url": "https://www.springfieldspringfield.co.uk/movie_script.php?movie=avengers-infinity-war"
+      },
+      {
+        "label": "เรื่องย่อและลำดับเหตุการณ์",
+        "url": "https://en.wikipedia.org/wiki/Avengers:_Infinity_War#Plot"
+      }
+    ]
+  }
+]

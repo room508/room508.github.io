@@ -1,0 +1,40 @@
+[
+  {
+    "id": "DEMO",
+    "title": "Demo Round",
+    "locked": false,
+    "demo": true
+  },
+  {
+    "id": "EP01",
+    "title": "Dunedays",
+    "deck": "dunedays",
+    "locked": false,
+    "demo": false
+  },
+  {
+    "id": "EP02",
+    "title": "Marvel Timeline",
+    "locked": false,
+    "demo": false,
+    "deck": "marvel-timeline"
+  },
+  {
+    "id": "EP03",
+    "title": "Coming Soon",
+    "locked": true,
+    "demo": false
+  },
+  {
+    "id": "EP04",
+    "title": "Coming Soon",
+    "locked": true,
+    "demo": false
+  },
+  {
+    "id": "EP05",
+    "title": "Coming Soon",
+    "locked": true,
+    "demo": false
+  }
+]
