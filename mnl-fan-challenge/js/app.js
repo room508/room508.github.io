@@ -4,7 +4,7 @@ import { hp01 } from "./hp01-ui.js";
 import { icon } from "./icons.js";
 import { loadData, getCatalog, loadDunedays, loadHP01 } from "./data.js?v=ep03";
 import { startGame, gameAction } from "./engine.js";
-import { createUI } from "./ui.js?v=ep03";
+import { createUI } from "./ui.js?v=categories";
 import { clearHistory } from "./storage.js";
 const app = document.getElementById("app");
 const state = { catalog: null, game: null, screen: "loading", roundCount: 5 };
