@@ -8,6 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const playerCountInput = document.getElementById('player-count');
     const imposterCountInput = document.getElementById('imposter-count');
     const errorMsg = document.getElementById('error-msg');
+    const startBtn = document.getElementById('start-btn');
 
     // Game Elements
     const playerTurnText = document.getElementById('player-turn');
@@ -30,16 +31,30 @@ document.addEventListener('DOMContentLoaded', () => {
     let totalImposters = 0;
 
     // Fetch Categories
-    fetch('imposter-resource/category.json')
-        .then(response => response.json())
-        .then(data => {
+    async function loadCategories() {
+        startBtn.disabled = true;
+        startBtn.textContent = "Start Game";
+        errorMsg.textContent = "";
+        categorySelect.options[0].textContent = "Loading...";
+        try {
+            const response = await fetch('imposter-resource/category.json');
+            if (!response.ok) throw new Error(`HTTP ${response.status}`);
+            const data = await response.json();
+            if (!Array.isArray(data) || !data.length || !data.every(cat => cat?.name && cat.file)) {
+                throw new Error("Invalid category list");
+            }
             categories = data;
             populateCategories();
-        })
-        .catch(err => {
+            categorySelect.disabled = false;
+        } catch (err) {
             console.error('Error loading categories:', err);
             errorMsg.textContent = "Failed to load game categories.";
-        });
+            categorySelect.options[0].textContent = "Unavailable";
+            startBtn.textContent = "Retry";
+        } finally {
+            startBtn.disabled = false;
+        }
+    }
 
     function populateCategories() {
         if (!categories) return;
@@ -65,7 +80,10 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Event Listeners
-    document.getElementById('start-btn').addEventListener('click', startGame);
+    startBtn.addEventListener('click', () => {
+        if (categories.length) startGame();
+        else loadCategories();
+    });
     actionButton.addEventListener('click', handleAction);
     document.getElementById('new-game-btn').addEventListener('click', resetGame);
 
@@ -89,7 +107,6 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         errorMsg.textContent = "";
 
-        const startBtn = document.getElementById('start-btn');
         startBtn.disabled = true;
         startBtn.textContent = "Loading...";
 
@@ -176,6 +193,8 @@ document.addEventListener('DOMContentLoaded', () => {
     function revealRole() {
         isRevealed = true;
         card.classList.add('flipped');
+        cardFront.setAttribute('aria-hidden', 'true');
+        cardBack.removeAttribute('aria-hidden');
 
         const role = players[currentPlayerIndex];
         if (role === 'Imposter') {
@@ -195,6 +214,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function nextTurn() {
+        cardBack.setAttribute('aria-hidden', 'true');
+        cardBack.replaceChildren();
+        cardFront.removeAttribute('aria-hidden');
         currentPlayerIndex++;
 
         if (currentPlayerIndex >= totalPlayers) {
@@ -243,4 +265,5 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Initial Load
     showScreen('setup');
+    loadCategories();
 });

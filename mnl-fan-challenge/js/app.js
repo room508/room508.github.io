@@ -1,5 +1,5 @@
-import { createTimelineUI } from "./timeline-ui.js?v=ep02-focus";
-import { createHostedUI } from "./dunedays-ui.js?v=ep03";
+import { createTimelineUI } from "./timeline-ui.js?v=clue-focus";
+import { createHostedUI } from "./dunedays-ui.js?v=clue-focus";
 import { hp01 } from "./hp01-ui.js";
 import { icon } from "./icons.js";
 import { loadData, getCatalog, loadDunedays, loadHP01 } from "./data.js?v=ep03";
@@ -61,7 +61,7 @@ function start(mode, category) {
     window.scrollTo(0, 0);
   });
 }
-function act(action, value) {
+function act(action, value, pointer = false) {
   if (!state.game) return;
   const draft =
     action === "clue" ? app.querySelector("#guess")?.value : undefined;
@@ -73,16 +73,17 @@ function act(action, value) {
       value ?? null,
     );
     drawGame();
-    if (action === "clue" && draft !== undefined && app.querySelector("#guess"))
-      app.querySelector("#guess").value = draft;
+    if (action === "clue") {
+      const guess = app.querySelector("#guess");
+      if (guess && draft !== undefined) guess.value = draft;
+      const nextClue = app.querySelector('[data-action="clue"]:not(:disabled)');
+      // Keep a tapped clue in view and avoid opening the mobile keyboard.
+      if (!pointer) (nextClue ?? guess ?? app.querySelector('[data-action="reveal"]')).focus();
+    }
     if (action === "judge")
       app
         .querySelector(`[data-action="judge"][data-index="${value}"]`)
         ?.focus();
-    if (action === "clue")
-      app
-        .querySelector(`[data-action="clue"]:not(:disabled)`)
-        ?.focus({ preventScroll: true });
     if (action === "next") {
       app.focus();
       window.scrollTo(0, 0);
@@ -162,6 +163,7 @@ app.addEventListener("click", (ev) => {
       act(
         b.dataset.action,
         b.dataset.index === undefined ? null : Number(b.dataset.index),
+        ev.detail > 0,
       );
   }
 });

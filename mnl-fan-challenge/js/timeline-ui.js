@@ -190,15 +190,16 @@ export function createTimelineUI(app, page) {
     changeTimeline(game, action, control.dataset.eventId);
     draw();
     if (["pick", "undo", "reset"].includes(action)) {
+      if (event.detail > 0) return;
       const sameAction = app.querySelector(
         `[data-timeline-action="${action}"]:not(:disabled)`,
       );
       if (sameAction) {
-        sameAction.focus({ preventScroll: true });
+        sameAction.focus();
       } else if (action === "pick") {
         app
           .querySelector('[data-timeline-action="confirm"]')
-          .focus({ preventScroll: true });
+          .focus();
       } else {
         const choices = [
           ...app.querySelectorAll(

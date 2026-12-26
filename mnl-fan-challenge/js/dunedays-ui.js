@@ -220,10 +220,11 @@ export function createHostedUI(app, page) {
       case "clue":
         openClue(game, index);
         drawRound();
+        if (event.detail > 0) break;
         (
           app.querySelector('[data-ep-action="clue"]:not(:disabled)') ??
           app.querySelector('[data-ep-action="reveal"]')
-        ).focus({ preventScroll: true });
+        ).focus();
         break;
       case "move": {
         const direction = Number(button.dataset.direction);

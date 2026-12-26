@@ -7,7 +7,7 @@
     <title>Imposter Game</title>
     <!-- Use Google Fonts for premium feel -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="imposter-resource/style.css">
+    <link rel="stylesheet" href="imposter-resource/style.css?v=landscape">
     <link rel="icon" type="image/png" href="imposter-resource/favicon.png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HNS7L9D6WS"></script>
   <script>
@@ -29,7 +29,7 @@
 
             <div class="setup-group">
                 <label for="category-select">Category</label>
-                <select id="category-select">
+                <select id="category-select" disabled>
                     <option disabled selected>Loading...</option>
                 </select>
             </div>
@@ -44,9 +44,9 @@
                 <input type="number" id="imposter-count" value="1" min="1" inputmode="numeric">
             </div>
 
-            <p id="error-msg"></p>
+            <p id="error-msg" role="alert"></p>
 
-            <button id="start-btn">Start Game</button>
+            <button id="start-btn" disabled>Start Game</button>
         </div>
 
         <!-- Game Screen -->
@@ -61,7 +61,7 @@
                         Tap Button to Reveal
                     </div>
                     <!-- Back (Hidden by default) -->
-                    <div class="card-face card-back" id="card-back-content">
+                    <div class="card-face card-back" id="card-back-content" aria-hidden="true">
                         <!-- Content injected by JS -->
                     </div>
                 </div>
@@ -82,7 +82,7 @@
         </div>
     </div>
 
-    <script src="imposter-resource/script.js"></script>
+    <script src="imposter-resource/script.js?v=roles"></script>
 </body>
 
 </html>
