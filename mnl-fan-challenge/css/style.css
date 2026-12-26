@@ -847,12 +847,40 @@ progress {
   }
 }
 
+#app[data-screen="hp01-setup"],
+#app[data-screen="hp01-results"],
 #app[data-screen="dunedays-setup"],
 #app[data-screen="dunedays-results"] {
   max-width: 840px;
 }
 #dunedays-setup .players [hidden] {
   display: none;
+}
+.hp-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0;
+}
+.hp-choices .rule {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 1.15rem;
+}
+.hp-choices b {
+  color: var(--accent);
+}
+.hp-choices .correct {
+  border-color: var(--accent);
+  background: #422439;
+}
+@media (max-width: 600px) {
+  .hp-choices {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 .dunedays-timeline {
   padding: 0;

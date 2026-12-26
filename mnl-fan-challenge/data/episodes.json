@@ -21,8 +21,9 @@
   },
   {
     "id": "EP03",
-    "title": "Coming Soon",
-    "locked": true,
+    "title": "Harry Potter Vol. 1",
+    "deck": "hp01",
+    "locked": false,
     "demo": false
   },
   {

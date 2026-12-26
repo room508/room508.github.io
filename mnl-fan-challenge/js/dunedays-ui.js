@@ -10,22 +10,37 @@ import {
   toggleAward,
   advanceDunedays,
   standings,
-} from "./dunedays.js";
+} from "./dunedays.js?v=ep03";
+import { choiceBoard } from "./hp01-ui.js";
 
-export function createDunedaysUI(app, page) {
-  let game;
+const dunedays = {
+  id: "EP01",
+  screen: "dunedays",
+  title: "Dunedays",
+  description: "3 รอบ · Dune และ Doomsday",
+  titles: roundTitles,
+  start: startDunedays,
+};
+
+export function createHostedUI(app, page) {
+  let game, episode;
   let deck;
   let names = ["", "", "", ""];
   let playerCount = 4;
 
-  function setup(episodeDeck) {
+  function setup(episodeDeck, config = dunedays) {
+    if (episode !== config) {
+      episode = config;
+      names = ["", "", "", ""];
+      playerCount = 4;
+    }
     deck = episodeDeck;
     game = undefined;
-    page("dunedays-setup", "Dunedays");
+    page(episode.screen + "-setup", episode.title);
     app.innerHTML = `
-      <div class="tag">EP01</div>
-      <h1>Dunedays</h1>
-      <p>3 รอบ · Dune และ Doomsday · ผู้ดำเนินรายการเป็นผู้ให้คะแนน</p>
+      <div class="tag">${episode.id}</div>
+      <h1>${episode.title}</h1>
+      <p>${episode.description} · ผู้ดำเนินรายการเป็นผู้ให้คะแนน</p>
       <form class="rule" id="dunedays-setup">
         <label for="dunedays-count">จำนวนผู้เล่น</label>
         <select id="dunedays-count" name="count">
@@ -56,7 +71,7 @@ export function createDunedaysUI(app, page) {
       event.preventDefault();
       playerCount = Number(form.elements.count.value);
       names = names.map((_, i) => form.elements[`player${i}`].value);
-      game = startDunedays(deck, names.slice(0, playerCount));
+      game = episode.start(deck, names.slice(0, playerCount));
       drawRound();
       app.focus();
     });
@@ -101,7 +116,7 @@ export function createDunedaysUI(app, page) {
   }
 
   function clueBoard(item) {
-    return `<h1 class="question">ตัวละครนี้คือใคร?</h1>
+    return `<h1 class="question">${e(item.question ?? "ตัวละครนี้คือใคร?")}</h1>
       ${item.clues
         .map((clue, i) => {
           const open = game.opened.has(i);
@@ -118,11 +133,12 @@ export function createDunedaysUI(app, page) {
     const answer =
       game.round === 2
         ? `<p>ลำดับอ้างอิงจากชีต</p><ol>${item.events.map((event) => `<li>${e(event)}</li>`).join("")}</ol>`
-        : `<strong>${e(item.answer)}</strong>`;
+        : `<strong>${item.choices ? "ABCD"[item.correct] + ". " : ""}${e(item.answer)}</strong>
+          ${item.explanation ? `<p>${e(item.explanation)}</p>` : ""}`;
     const lastItem = game.index + 1 === game.rounds[game.round].length;
     const nextLabel = !lastItem
       ? "ข้อถัดไป"
-      : game.round === 2
+      : game.round + 1 === game.rounds.length
         ? "ดูผลคะแนน"
         : "รอบถัดไป";
     return `<dialog aria-labelledby="dunedays-answer">
@@ -147,12 +163,12 @@ export function createDunedaysUI(app, page) {
   function drawRound() {
     const item = currentItem(game);
     const total = game.rounds[game.round].length;
-    page("dunedays-game", `Dunedays / ${roundTitles[game.round]}`);
+    page(episode.screen + "-game", `${episode.title} / ${episode.titles[game.round]}`);
     app.innerHTML = `
       <div class="row">
         <div>
-          <div class="tag">EP01 · Dunedays</div>
-          <b>ROUND ${game.round + 1} / 3 · ${roundTitles[game.round]}</b>
+          <div class="tag">${episode.id} · ${episode.title}</div>
+          <b>ROUND ${game.round + 1} / ${game.rounds.length} · ${episode.titles[game.round]}</b>
         </div>
         <em>${itemPoints(game)} PTS</em>
       </div>
@@ -161,7 +177,7 @@ export function createDunedaysUI(app, page) {
         <aside>${scoreboard()}</aside>
         <section>
           <div class="tag">${e(item.franchise)} · ${game.index + 1} / ${total}</div>
-          ${game.round === 1 ? clueBoard(item) : game.round === 2 ? timeline() : `<h1 class="question">${e(item.question)}</h1>`}
+          ${item.choices ? choiceBoard(item, game.revealed) : game.round === 1 ? clueBoard(item) : game.round === 2 ? timeline() : `<h1 class="question">${e(item.question)}</h1>`}
           <div class="actions">
             <button class="primary" data-ep-action="reveal">${game.round === 2 ? "เฉลยลำดับ" : "เฉลยคำตอบ"}</button>
           </div>
@@ -171,11 +187,11 @@ export function createDunedaysUI(app, page) {
   }
 
   function results() {
-    page("dunedays-results", "Dunedays / Results");
+    page(episode.screen + "-results", episode.title + " / Results");
     const ranking = standings(game);
     const winners = ranking.filter(({ place }) => place === 1);
     app.innerHTML = `
-      <div class="tag">EP01 · Dunedays</div>
+      <div class="tag">${episode.id} · ${episode.title}</div>
       <h1>ผลการแข่งขัน</h1>
       <div class="hero podium">
         ${icon("trophy")}
@@ -252,7 +268,7 @@ export function createDunedaysUI(app, page) {
         window.scrollTo(0, 0);
         break;
       case "replay":
-        setup(deck);
+        setup(deck, episode);
         app.focus();
         break;
     }

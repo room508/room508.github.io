@@ -22,6 +22,12 @@ export function getCatalog(db) {
   };
 }
 
+export async function loadHP01() {
+  const response = await fetch(new URL("../data/hp01.json", import.meta.url));
+  if (!response.ok) throw new Error("โหลดคำถาม Harry Potter ไม่สำเร็จ กรุณาลองอีกครั้ง");
+  return response.json();
+}
+
 export async function loadDunedays() {
   const response = await fetch(
     new URL("../data/dunedays.json", import.meta.url),

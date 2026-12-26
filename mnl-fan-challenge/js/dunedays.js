@@ -3,11 +3,15 @@ import { cluePoints, randomize } from "./engine.js";
 export const roundTitles = ["Trivia", "Guess the Character", "Timeline"];
 
 export function startDunedays(deck, names) {
+  return startHostedGame([deck.trivia, deck.characters, deck.timelines], names);
+}
+
+export function startHostedGame(rounds, names) {
   if (names.length < 1 || names.length > 4) {
     throw new Error("เลือกผู้เล่น 1–4 คน");
   }
   const game = {
-    rounds: [deck.trivia, deck.characters, deck.timelines],
+    rounds,
     round: 0,
     index: 0,
     players: names.map((name, i) => name.trim() || `ผู้เล่น ${i + 1}`),

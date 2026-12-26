@@ -1,9 +1,10 @@
 import { createTimelineUI } from "./timeline-ui.js?v=ep02-focus";
-import { createDunedaysUI } from "./dunedays-ui.js";
+import { createHostedUI } from "./dunedays-ui.js?v=ep03";
+import { hp01 } from "./hp01-ui.js";
 import { icon } from "./icons.js";
-import { loadData, getCatalog, loadDunedays } from "./data.js";
+import { loadData, getCatalog, loadDunedays, loadHP01 } from "./data.js?v=ep03";
 import { startGame, gameAction } from "./engine.js";
-import { createUI } from "./ui.js?v=ep02";
+import { createUI } from "./ui.js?v=ep03";
 import { clearHistory } from "./storage.js";
 const app = document.getElementById("app");
 const state = { catalog: null, game: null, screen: "loading", roundCount: 5 };
@@ -19,13 +20,13 @@ const {
   setup,
   drawHistory,
 } = createUI(app, state, act);
-const episode = createDunedaysUI(app, page);
-let episodeDeck;
+const episode = createHostedUI(app, page);
+let episodeDeck, hpDeck;
 const timeline = createTimelineUI(app, page);
 let timelineDeck;
 function canLeaveGame() {
   return (
-    !["game", "dunedays-game", "timeline-game"].includes(state.screen) ||
+    !["game", "dunedays-game", "hp01-game", "timeline-game"].includes(state.screen) ||
     confirm("ออกจากเกมนี้หรือไม่?")
   );
 }
@@ -103,6 +104,13 @@ app.addEventListener("click", (ev) => {
           timelineDeck = await response.json();
         }
         timeline.setup(timelineDeck);
+        app.focus();
+      });
+      break;
+    case "hp01":
+      run(async () => {
+        hpDeck ??= await loadHP01();
+        episode.setup(hpDeck, hp01);
         app.focus();
       });
       break;

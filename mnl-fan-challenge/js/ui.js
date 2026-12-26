@@ -56,7 +56,7 @@ export function createUI(app, state, act) {
   function episodeButton(ep) {
     if (!ep.locked) {
       if (ep.demo) return btn("PLAY", "rules", "primary");
-      if (ep.deck === "dunedays" || ep.deck === "marvel-timeline") {
+      if (["dunedays", "marvel-timeline", "hp01"].includes(ep.deck)) {
         return btn(
           "PLAY",
           ep.deck,

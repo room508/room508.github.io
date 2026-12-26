@@ -6,6 +6,19 @@ A Thai-language entertainment quiz for movie and TV fans. Reveal up to five clue
 
 [**Play MNL FAN CHALLENGE**](https://room508.github.io/mnl-fan-challenge/)
 
+## EP03 · Harry Potter Vol. 1
+
+One host runs a Thai quiz for 1–4 players. Each game draws 20 multiple-choice
+questions and then 4 clue questions without repeats. Reveal the answer, select
+everyone who answered correctly, then advance to apply the points. Select
+nobody to skip the award. Multiple choice earns 1 point. Open the five clues
+in any order for 5 down to 1 point. A perfect game earns 40 points.
+
+The episode loads `data/hp01.json` only when opened. To refresh the bank,
+copy the supplied `docs/MNL_HP01.json` into that file, preserving UTF-8,
+choice order and zero-based answer indexes. Run the tests before publishing.
+Only the copy inside this site is needed at runtime.
+
 ## Features
 
 - 735 Quick Play questions across 8 game modes and 699 unique answer groups.

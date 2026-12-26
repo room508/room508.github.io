@@ -1,0 +1,2774 @@
+{
+  "Title": "Harry Potter Vol.1 : Harry Potter and the Philosopher's Stone",
+  "Language": "th",
+  "Source_Title": "Harry Potter and the Philosopher's Stone",
+  "Edition": "UK novel, 1997",
+  "Rules": {
+    "HINT": [
+      5,
+      4,
+      3,
+      2,
+      1
+    ],
+    "MCQ": 1,
+    "wrong": 0,
+    "Answer_Index": "zero-based"
+  },
+  "Questions": [
+    {
+      "Question_ID": "HP01-HINT-001",
+      "Answer_Group_ID": "HP01-001",
+      "Mode": "HINT",
+      "Category_Tags": "CHARACTER",
+      "Chapter": 1,
+      "Question_Text": "ตัวละครใดตรงกับคำใบ้",
+      "Answer": "แฮร์รี่ พอตเตอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps1/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Harry Potter",
+        "แฮร์รี่",
+        "Harry"
+      ],
+      "Answer_Explanation": "แฮร์รี่ พอตเตอร์ · มีแผลเป็นรูปสายฟ้าที่หน้าผาก",
+      "Hint_1": "เคยได้ของขวัญเป็นเหรียญเล็ก ๆ จากญาติ",
+      "Hint_2": "เคยขึ้นไปอยู่บนหลังคาครัวโรงเรียนโดยไม่รู้ตัว",
+      "Hint_3": "ได้ของใช้ของพ่อคืนในวันคริสต์มาส",
+      "Hint_4": "จับลูกบอลทองด้วยปาก",
+      "Hint_5": "มีแผลเป็นรูปสายฟ้าที่หน้าผาก"
+    },
+    {
+      "Question_ID": "HP01-HINT-002",
+      "Answer_Group_ID": "HP01-002",
+      "Mode": "HINT",
+      "Category_Tags": "CHARACTER",
+      "Chapter": 10,
+      "Question_Text": "ตัวละครใดตรงกับคำใบ้",
+      "Answer": "เฮอร์ไมโอนี่ เกรนเจอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Hermione Granger",
+        "เฮอร์ไมโอนี่",
+        "Hermione"
+      ],
+      "Answer_Explanation": "เฮอร์ไมโอนี่ เกรนเจอร์ · แก้การออกเสียงคาถาลอยตัวให้รอน",
+      "Hint_1": "เคยแต่งเรื่องว่าตั้งใจออกไปจัดการสัตว์อันตรายเอง",
+      "Hint_2": "พบข้อมูลสำคัญในหนังสือที่หยิบมาอ่านเล่น",
+      "Hint_3": "ใช้ตรรกะเลือกขวดที่พาเพื่อนเดินหน้าต่อ",
+      "Hint_4": "เคยจุดไฟที่เสื้อคลุมอาจารย์",
+      "Hint_5": "แก้การออกเสียงคาถาลอยตัวให้รอน"
+    },
+    {
+      "Question_ID": "HP01-HINT-003",
+      "Answer_Group_ID": "HP01-003",
+      "Mode": "HINT",
+      "Category_Tags": "CHARACTER",
+      "Chapter": 16,
+      "Question_Text": "ตัวละครใดตรงกับคำใบ้",
+      "Answer": "รอน วีสลีย์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Ron Weasley",
+        "รอน",
+        "Ron"
+      ],
+      "Answer_Explanation": "รอน วีสลีย์ · ยอมให้ควีนกินตัวเองเพื่อเปิดทางให้เพื่อนรุกจน",
+      "Hint_1": "เห็นตัวเองถือถ้วยถึงสองใบในกระจก",
+      "Hint_2": "ได้รับเสื้อถักสีเลือดหมู",
+      "Hint_3": "ใช้ไม้กายสิทธิ์เก่าของพี่ชาย",
+      "Hint_4": "เลี้ยงหนูชื่อสแคบเบอร์ส",
+      "Hint_5": "ยอมให้ควีนกินตัวเองเพื่อเปิดทางให้เพื่อนรุกจน"
+    },
+    {
+      "Question_ID": "HP01-HINT-004",
+      "Answer_Group_ID": "HP01-004",
+      "Mode": "HINT",
+      "Category_Tags": "CHARACTER",
+      "Chapter": 11,
+      "Question_Text": "ตัวละครใดตรงกับคำใบ้",
+      "Answer": "เซเวอรัส สเนป",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Severus Snape",
+        "เซเวอรัส",
+        "Severus"
+      ],
+      "Answer_Explanation": "เซเวอรัส สเนป · สอนปรุงยาและถามถึงบีซัวร์ในคาบแรก",
+      "Hint_1": "เคยติดหนี้ชีวิตพ่อของนักเรียนคนหนึ่ง",
+      "Hint_2": "รับหน้าที่กรรมการในนัดที่จบเร็วมาก",
+      "Hint_3": "ขาเจ็บเพราะพยายามผ่านสุนัข",
+      "Hint_4": "ร่ายคาถาต้านระหว่างการแข่งขัน",
+      "Hint_5": "สอนปรุงยาและถามถึงบีซัวร์ในคาบแรก"
+    },
+    {
+      "Question_ID": "HP01-HINT-005",
+      "Answer_Group_ID": "HP01-005",
+      "Mode": "HINT",
+      "Category_Tags": "CHARACTER",
+      "Chapter": 17,
+      "Question_Text": "ตัวละครใดตรงกับคำใบ้",
+      "Answer": "อัลบัส ดัมเบิลดอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Albus Dumbledore",
+        "อัลบัส",
+        "Albus"
+      ],
+      "Answer_Explanation": "อัลบัส ดัมเบิลดอร์ · เป็นอาจารย์ใหญ่ฮอกวอตส์",
+      "Hint_1": "ชอบดนตรีแชมเบอร์กับโบว์ลิ่งสิบพิน",
+      "Hint_2": "อ้างว่าเห็นถุงเท้าขนสัตว์ในกระจก",
+      "Hint_3": "เคยทำงานเล่นแร่แปรธาตุกับเฟลมเมล",
+      "Hint_4": "มอบสิบคะแนนสุดท้ายที่พลิกผลถ้วยบ้าน",
+      "Hint_5": "เป็นอาจารย์ใหญ่ฮอกวอตส์"
+    },
+    {
+      "Question_ID": "HP01-HINT-006",
+      "Answer_Group_ID": "HP01-006",
+      "Mode": "HINT",
+      "Category_Tags": "CHARACTER",
+      "Chapter": 17,
+      "Question_Text": "ตัวละครใดตรงกับคำใบ้",
+      "Answer": "ลอร์ดโวลเดอมอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Lord Voldemort",
+        "ลอร์ดโวลเดอมอร์",
+        "Voldemort"
+      ],
+      "Answer_Explanation": "ลอร์ดโวลเดอมอร์ · คนส่วนใหญ่เรียกว่า คนที่คุณก็รู้ว่าใคร",
+      "Hint_1": "ไม้ของเขายาวสิบสามนิ้วครึ่ง",
+      "Hint_2": "มีคนเชื่อว่าเขายังไม่ตาย",
+      "Hint_3": "ต้องพึ่งเลือดยูนิคอร์นเพื่อประทังชีวิต",
+      "Hint_4": "ใบหน้าซ่อนอยู่ใต้ผ้าโพกศีรษะของอีกคน",
+      "Hint_5": "คนส่วนใหญ่เรียกว่า คนที่คุณก็รู้ว่าใคร"
+    },
+    {
+      "Question_ID": "HP01-HINT-007",
+      "Answer_Group_ID": "HP01-007",
+      "Mode": "HINT",
+      "Category_Tags": "CHARACTER",
+      "Chapter": 4,
+      "Question_Text": "ตัวละครใดตรงกับคำใบ้",
+      "Answer": "รูเบอัส แฮกริด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps4/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Rubeus Hagrid",
+        "รูเบอัส",
+        "Rubeus"
+      ],
+      "Answer_Explanation": "รูเบอัส แฮกริด · พังประตูกระท่อมกลางทะเลแล้วบอกแฮร์รี่ว่าเป็นพ่อมด",
+      "Hint_1": "ถักของชิ้นใหญ่ระหว่างนั่งรถไฟ",
+      "Hint_2": "ได้ไข่จากการเล่นไพ่",
+      "Hint_3": "เคยถูกไล่ออกจากโรงเรียนแต่ยังทำงานที่นั่น",
+      "Hint_4": "พกร่มสีชมพู",
+      "Hint_5": "พังประตูกระท่อมกลางทะเลแล้วบอกแฮร์รี่ว่าเป็นพ่อมด"
+    },
+    {
+      "Question_ID": "HP01-HINT-008",
+      "Answer_Group_ID": "HP01-008",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 1,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ซอยพรีเว็ต",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps1/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Privet Drive"
+      ],
+      "Answer_Explanation": "ซอยพรีเว็ต · ครอบครัวเดอร์สลีย์อยู่บ้านเลขที่สี่บนถนนนี้",
+      "Hint_1": "มีคนเห็นแมวเหมือนกำลังอ่านป้ายถนน",
+      "Hint_2": "มีผู้เฝ้ารอตั้งแต่เช้าจนดึก",
+      "Hint_3": "ไฟถนนถูกดับทีละดวง",
+      "Hint_4": "เด็กทารกถูกวางไว้หน้าประตูบ้าน",
+      "Hint_5": "ครอบครัวเดอร์สลีย์อยู่บ้านเลขที่สี่บนถนนนี้"
+    },
+    {
+      "Question_ID": "HP01-HINT-009",
+      "Answer_Group_ID": "HP01-009",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 3,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ห้องใต้บันได",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps3/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Cupboard under the stairs"
+      ],
+      "Answer_Explanation": "ห้องใต้บันได · อยู่ใต้ทางขึ้นชั้นบนของบ้านเดอร์สลีย์",
+      "Hint_1": "มีแมงมุมเป็นเพื่อนร่วมห้อง",
+      "Hint_2": "เจ้าของบ้านใช้ที่นี่ลงโทษเด็ก",
+      "Hint_3": "จดหมายฉบับแรกระบุที่นี่อย่างเจาะจง",
+      "Hint_4": "เด็กที่นอนที่นี่ได้ย้ายไปห้องนอนเล็ก",
+      "Hint_5": "อยู่ใต้ทางขึ้นชั้นบนของบ้านเดอร์สลีย์"
+    },
+    {
+      "Question_ID": "HP01-HINT-010",
+      "Answer_Group_ID": "HP01-010",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 2,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "โรงเลื้อยคลาน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps2/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Reptile House"
+      ],
+      "Answer_Explanation": "โรงเลื้อยคลาน · เป็นส่วนของสวนสัตว์ที่งูเหลือมหนีออกมา",
+      "Hint_1": "การมาเยือนเริ่มจากงานวันเกิด",
+      "Hint_2": "มีป้ายบอกถิ่นกำเนิดของสัตว์",
+      "Hint_3": "ผู้มาเยือนคนหนึ่งสื่อสารกับสัตว์ได้",
+      "Hint_4": "กระจกกั้นหายไปโดยไม่มีใครทุบ",
+      "Hint_5": "เป็นส่วนของสวนสัตว์ที่งูเหลือมหนีออกมา"
+    },
+    {
+      "Question_ID": "HP01-HINT-011",
+      "Answer_Group_ID": "HP01-011",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 4,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "กระท่อมบนโขดหิน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps4/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Hut on the Rock"
+      ],
+      "Answer_Explanation": "กระท่อมบนโขดหิน · เป็นที่หลบจดหมายกลางทะเลของลุงเวอร์นอน",
+      "Hint_1": "มีเสบียงเป็นมันฝรั่งทอดกรอบกับกล้วย",
+      "Hint_2": "ต้องยืมเรือเพื่อเดินทางมา",
+      "Hint_3": "พายุโหมในคืนก่อนวันเกิด",
+      "Hint_4": "ประตูหลุดจากบานพับตอนเที่ยงคืน",
+      "Hint_5": "เป็นที่หลบจดหมายกลางทะเลของลุงเวอร์นอน"
+    },
+    {
+      "Question_ID": "HP01-HINT-012",
+      "Answer_Group_ID": "HP01-012",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 5,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ร้านหม้อใหญ่รั่ว",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Leaky Cauldron"
+      ],
+      "Answer_Explanation": "ร้านหม้อใหญ่รั่ว · ผับที่มีกำแพงอิฐเปิดไปตรอกไดแอกอน",
+      "Hint_1": "คนเดินถนนส่วนใหญ่มองข้ามที่นี่",
+      "Hint_2": "เจ้าของร้านชื่อทอม",
+      "Hint_3": "มีคนขอจับมือเด็กคนเดิมหลายครั้ง",
+      "Hint_4": "เป็นจุดที่แฮร์รี่พบควีเรลล์ครั้งแรก",
+      "Hint_5": "ผับที่มีกำแพงอิฐเปิดไปตรอกไดแอกอน"
+    },
+    {
+      "Question_ID": "HP01-HINT-013",
+      "Answer_Group_ID": "HP01-013",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 5,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ตรอกไดแอกอน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Diagon Alley"
+      ],
+      "Answer_Explanation": "ตรอกไดแอกอน · ถนนช็อปปิงพ่อมดหลังร้านหม้อใหญ่รั่ว",
+      "Hint_1": "ทางเข้าแห่งหนึ่งต้องนับอิฐจากถังขยะ",
+      "Hint_2": "มีร้านขายอุปกรณ์ดูดาว",
+      "Hint_3": "เป็นที่ซื้อชุดนักเรียนและตำรา",
+      "Hint_4": "มีทั้งธนาคารและร้านไม้กายสิทธิ์",
+      "Hint_5": "ถนนช็อปปิงพ่อมดหลังร้านหม้อใหญ่รั่ว"
+    },
+    {
+      "Question_ID": "HP01-HINT-014",
+      "Answer_Group_ID": "HP01-014",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 5,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ธนาคารกริงกอตส์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Gringotts"
+      ],
+      "Answer_Explanation": "ธนาคารกริงกอตส์ · ธนาคารที่บริหารโดยก็อบลิน",
+      "Hint_1": "มีคำเตือนเรื่องขโมยที่ประตูเงิน",
+      "Hint_2": "ภายในมีทางแยกคดเคี้ยว",
+      "Hint_3": "ใช้รถรางลงไปใต้ดิน",
+      "Hint_4": "มีข่าวบุกรุกในวันเกิดแฮร์รี่",
+      "Hint_5": "ธนาคารที่บริหารโดยก็อบลิน"
+    },
+    {
+      "Question_ID": "HP01-HINT-015",
+      "Answer_Group_ID": "HP01-015",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 5,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ห้องนิรภัย 713",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Vault 713"
+      ],
+      "Answer_Explanation": "ห้องนิรภัย 713 · ห้องสามหลักที่แฮกริดรับศิลาออกจากกริงกอตส์",
+      "Hint_1": "ไม่มีเงินกองอยู่ข้างในตอนแฮร์รี่ไป",
+      "Hint_2": "เปิดโดยใช้นิ้วลูบประตู",
+      "Hint_3": "ของข้างในห่อกระดาษสีน้ำตาล",
+      "Hint_4": "ผู้บุกรุกมาในวันเดียวกับที่ของถูกย้ายออก",
+      "Hint_5": "ห้องสามหลักที่แฮกริดรับศิลาออกจากกริงกอตส์"
+    },
+    {
+      "Question_ID": "HP01-HINT-016",
+      "Answer_Group_ID": "HP01-016",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 5,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ร้านโอลลิแวนเดอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Ollivanders"
+      ],
+      "Answer_Explanation": "ร้านโอลลิแวนเดอร์ · ร้านที่ไม้กายสิทธิ์เลือกพ่อมด",
+      "Hint_1": "หน้าต่างโชว์สินค้าเพียงชิ้นเดียวบนเบาะสีซีด",
+      "Hint_2": "สายวัดทำงานเองได้",
+      "Hint_3": "เจ้าของจำของที่เคยขายให้พ่อแม่ลูกค้าได้",
+      "Hint_4": "มีกล่องแคบยาวซ้อนถึงเพดาน",
+      "Hint_5": "ร้านที่ไม้กายสิทธิ์เลือกพ่อมด"
+    },
+    {
+      "Question_ID": "HP01-HINT-017",
+      "Answer_Group_ID": "HP01-017",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 6,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ชานชาลาเก้าเศษสามส่วนสี่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Platform 9¾"
+      ],
+      "Answer_Explanation": "ชานชาลาเก้าเศษสามส่วนสี่ · ชานชาลาที่อยู่ระหว่างเก้ากับสิบ",
+      "Hint_1": "มีคนพานกฮูกมาส่งพร้อมลูกหลาน",
+      "Hint_2": "หมอกควันมาจากหัวรถจักรสีแดง",
+      "Hint_3": "ครอบครัวผมแดงสาธิตวิธีเข้า",
+      "Hint_4": "ต้องผ่านแผงกั้นในคิงส์ครอส",
+      "Hint_5": "ชานชาลาที่อยู่ระหว่างเก้ากับสิบ"
+    },
+    {
+      "Question_ID": "HP01-HINT-018",
+      "Answer_Group_ID": "HP01-018",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 7,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ห้องโถงใหญ่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Great Hall"
+      ],
+      "Answer_Explanation": "ห้องโถงใหญ่ · ห้องกินเลี้ยงที่มีเทียนลอยอยู่",
+      "Hint_1": "นักเรียนเห็นดาวได้แม้อยู่ในอาคาร",
+      "Hint_2": "มีคนร้องเพลงเดียวกันคนละทำนอง",
+      "Hint_3": "มีโต๊ะยาวสำหรับนักเรียนสี่ตัว",
+      "Hint_4": "ใช้จัดพิธีคัดสรรและประกาศผลถ้วยบ้าน",
+      "Hint_5": "ห้องกินเลี้ยงที่มีเทียนลอยอยู่"
+    },
+    {
+      "Question_ID": "HP01-HINT-019",
+      "Answer_Group_ID": "HP01-019",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 7,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ห้องนั่งเล่นรวมกริฟฟินดอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Gryffindor Common Room"
+      ],
+      "Answer_Explanation": "ห้องนั่งเล่นรวมกริฟฟินดอร์ · ห้องส่วนกลางหลังภาพสุภาพสตรีอ้วน",
+      "Hint_1": "มีเก้าอี้นวมนั่งสบาย",
+      "Hint_2": "มีทางแยกขึ้นหอนอนหญิงและชาย",
+      "Hint_3": "เนวิลล์พยายามขวางเพื่อนที่นี่",
+      "Hint_4": "ต้องบอกรหัสผ่านให้ภาพวาด",
+      "Hint_5": "ห้องส่วนกลางหลังภาพสุภาพสตรีอ้วน"
+    },
+    {
+      "Question_ID": "HP01-HINT-020",
+      "Answer_Group_ID": "HP01-020",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 8,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "กระท่อมแฮกริด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Hagrid’s Hut"
+      ],
+      "Answer_Explanation": "กระท่อมแฮกริด · บ้านไม้ริมป่าที่ใช้ฟักไข่มังกร",
+      "Hint_1": "มีหน้าไม้และรองเท้าบูตใหญ่",
+      "Hint_2": "แขกเคยได้กินขนมแข็งจนแทบฟันหัก",
+      "Hint_3": "มีข่าวหนังสือพิมพ์ชิ้นสำคัญวางอยู่",
+      "Hint_4": "ฟางอาศัยอยู่ด้วย",
+      "Hint_5": "บ้านไม้ริมป่าที่ใช้ฟักไข่มังกร"
+    },
+    {
+      "Question_ID": "HP01-HINT-021",
+      "Answer_Group_ID": "HP01-021",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 9,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ห้องถ้วยรางวัล",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Trophy Room"
+      ],
+      "Answer_Explanation": "ห้องถ้วยรางวัล · ห้องเก็บรางวัลที่ใช้เป็นจุดนัดดวล",
+      "Hint_1": "มีตู้กระจกจัดแสดงของมีค่า",
+      "Hint_2": "นักเรียนมารอกันตอนกลางคืน",
+      "Hint_3": "ฟิลช์มาตรวจแทนคู่แข่ง",
+      "Hint_4": "มัลฟอยเป็นคนนัดแต่ไม่มา",
+      "Hint_5": "ห้องเก็บรางวัลที่ใช้เป็นจุดนัดดวล"
+    },
+    {
+      "Question_ID": "HP01-HINT-022",
+      "Answer_Group_ID": "HP01-022",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 12,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "เขตหวงห้ามของห้องสมุด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Restricted Section"
+      ],
+      "Answer_Explanation": "เขตหวงห้ามของห้องสมุด · ส่วนที่จำกัดผู้อ่านในห้องสมุด",
+      "Hint_1": "ต้องได้รับอนุญาตจากอาจารย์",
+      "Hint_2": "มีเชือกกั้นเขต",
+      "Hint_3": "เด็กคนหนึ่งถือตะเกียงเข้ามาตอนดึก",
+      "Hint_4": "หนังสือเล่มหนึ่งส่งเสียงกรีดร้อง",
+      "Hint_5": "ส่วนที่จำกัดผู้อ่านในห้องสมุด"
+    },
+    {
+      "Question_ID": "HP01-HINT-023",
+      "Answer_Group_ID": "HP01-023",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 14,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "หอคอยดูดาว",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Astronomy Tower"
+      ],
+      "Answer_Explanation": "หอคอยดูดาว · ยอดหอที่ใช้ส่งมังกรไปโรมาเนีย",
+      "Hint_1": "ต้องเดินขึ้นที่สูงพร้อมสัมภาระหนัก",
+      "Hint_2": "แขกมารับของโดยไม่ลงทางบันได",
+      "Hint_3": "มีไม้กวาดสี่ด้ามมารวมกัน",
+      "Hint_4": "เด็กสองคนลืมผ้าคลุมไว้ที่นี่",
+      "Hint_5": "ยอดหอที่ใช้ส่งมังกรไปโรมาเนีย"
+    },
+    {
+      "Question_ID": "HP01-HINT-024",
+      "Answer_Group_ID": "HP01-024",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 15,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ป่าต้องห้าม",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Forbidden Forest"
+      ],
+      "Answer_Explanation": "ป่าต้องห้าม · ป่าที่นักเรียนถูกกักบริเวณให้ตามหายูนิคอร์น",
+      "Hint_1": "มีรอยสีเงินบนพื้น",
+      "Hint_2": "มีการแบ่งกลุ่มพร้อมสุนัขหนึ่งตัว",
+      "Hint_3": "ใช้ประกายไฟส่งสัญญาณหากัน",
+      "Hint_4": "มีเซนทอร์คอยดูดาว",
+      "Hint_5": "ป่าที่นักเรียนถูกกักบริเวณให้ตามหายูนิคอร์น"
+    },
+    {
+      "Question_ID": "HP01-HINT-025",
+      "Answer_Group_ID": "HP01-025",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 16,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ห้องกุญแจบินได้",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Winged Key Chamber"
+      ],
+      "Answer_Explanation": "ห้องกุญแจบินได้ · ห้องที่ต้องบินจับกุญแจให้ตรงกับแม่กุญแจ",
+      "Hint_1": "ดูเหมือนมีฝูงนกอยู่ข้างบน",
+      "Hint_2": "อยู่ถัดจากด่านพืช",
+      "Hint_3": "มีอุปกรณ์กีฬาให้ใช้",
+      "Hint_4": "ต้องสังเกตปีกที่เสียหาย",
+      "Hint_5": "ห้องที่ต้องบินจับกุญแจให้ตรงกับแม่กุญแจ"
+    },
+    {
+      "Question_ID": "HP01-HINT-026",
+      "Answer_Group_ID": "HP01-026",
+      "Mode": "HINT",
+      "Category_Tags": "LOCATION",
+      "Chapter": 16,
+      "Question_Text": "สถานที่ใดตรงกับคำใบ้",
+      "Answer": "ห้องปริศนายา",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Potions Chamber"
+      ],
+      "Answer_Explanation": "ห้องปริศนายา · ห้องที่สเนปเตรียมขวดเจ็ดใบไว้",
+      "Hint_1": "มีทางออกทั้งสองด้าน",
+      "Hint_2": "ต้องอ่านคำใบ้และตัดตัวเลือก",
+      "Hint_3": "มีเปลวไฟสีดำและม่วง",
+      "Hint_4": "ของบนโต๊ะมีทั้งไวน์และยาพิษ",
+      "Hint_5": "ห้องที่สเนปเตรียมขวดเจ็ดใบไว้"
+    },
+    {
+      "Question_ID": "HP01-HINT-027",
+      "Answer_Group_ID": "HP01-027",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 1,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "ที่ดับไฟ",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps1/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Put-Outer"
+      ],
+      "Answer_Explanation": "ที่ดับไฟ · อุปกรณ์ที่ดัมเบิลดอร์ใช้ดับไฟถนน",
+      "Hint_1": "มีลักษณะคล้ายของใช้มักเกิ้ล",
+      "Hint_2": "เจ้าของใช้มันยามดึก",
+      "Hint_3": "ทำให้คนในบ้านมองออกมาเห็นได้ยาก",
+      "Hint_4": "เก็บแสงแล้วปล่อยกลับได้",
+      "Hint_5": "อุปกรณ์ที่ดัมเบิลดอร์ใช้ดับไฟถนน"
+    },
+    {
+      "Question_ID": "HP01-HINT-028",
+      "Answer_Group_ID": "HP01-028",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 1,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "มอเตอร์ไซค์บินได้",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps1/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Flying Motorbike"
+      ],
+      "Answer_Explanation": "มอเตอร์ไซค์บินได้ · พาหนะสองล้อที่ลงมาจากฟ้าพร้อมทารก",
+      "Hint_1": "เจ้าของตัวจริงไม่ได้มาด้วย",
+      "Hint_2": "คนขับคิดจะนำไปคืน",
+      "Hint_3": "ผู้โดยสารหลับระหว่างทาง",
+      "Hint_4": "แฮกริดยืมมาจากซิเรียส แบล็ก",
+      "Hint_5": "พาหนะสองล้อที่ลงมาจากฟ้าพร้อมทารก"
+    },
+    {
+      "Question_ID": "HP01-HINT-029",
+      "Answer_Group_ID": "HP01-029",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 5,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "ไม้กายสิทธิ์ของแฮร์รี่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Harry’s Wand"
+      ],
+      "Answer_Explanation": "ไม้กายสิทธิ์ของแฮร์รี่ · ไม้ที่เลือกแฮร์รี่ในร้านโอลลิแวนเดอร์",
+      "Hint_1": "ราคาของชิ้นนี้คือเจ็ดเกลเลียน",
+      "Hint_2": "มีความยาวสิบเอ็ดนิ้ว",
+      "Hint_3": "ทำจากไม้ฮอลลี่",
+      "Hint_4": "แกนกลางมาจากนกตัวเดียวกับของโวลเดอมอร์",
+      "Hint_5": "ไม้ที่เลือกแฮร์รี่ในร้านโอลลิแวนเดอร์"
+    },
+    {
+      "Question_ID": "HP01-HINT-030",
+      "Answer_Group_ID": "HP01-030",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 6,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "การ์ดกบช็อกโกแลต",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Chocolate Frog Card"
+      ],
+      "Answer_Explanation": "การ์ดกบช็อกโกแลต · ของสะสมที่แถมมากับขนมรูปกบ",
+      "Hint_1": "บางคนมีใบซ้ำเป็นจำนวนมาก",
+      "Hint_2": "บุคคลในภาพหายไปแล้วกลับมาได้",
+      "Hint_3": "ด้านหลังมีประวัติย่อ",
+      "Hint_4": "ข้อมูลใบหนึ่งช่วยไขปริศนาชื่อเฟลมเมล",
+      "Hint_5": "ของสะสมที่แถมมากับขนมรูปกบ"
+    },
+    {
+      "Question_ID": "HP01-HINT-031",
+      "Answer_Group_ID": "HP01-031",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 7,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "หมวกคัดสรร",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Sorting Hat"
+      ],
+      "Answer_Explanation": "หมวกคัดสรร · หมวกที่ประกาศบ้านของนักเรียนใหม่",
+      "Hint_1": "ปกติปรากฏตัวบนเก้าอี้สี่ขา",
+      "Hint_2": "ดูเก่าและมีรอยปะ",
+      "Hint_3": "ร้องเพลงก่อนเริ่มงาน",
+      "Hint_4": "ได้ยินความคิดของผู้สวม",
+      "Hint_5": "หมวกที่ประกาศบ้านของนักเรียนใหม่"
+    },
+    {
+      "Question_ID": "HP01-HINT-032",
+      "Answer_Group_ID": "HP01-032",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 9,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "ลูกแก้วเตือนความจำ",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Remembrall"
+      ],
+      "Answer_Explanation": "ลูกแก้วเตือนความจำ · ลูกแก้วที่คุณย่าส่งให้เนวิลล์",
+      "Hint_1": "มาถึงโรงเรียนในพัสดุจากผู้ปกครอง",
+      "Hint_2": "เจ้าของยังต้องคิดเองว่าพลาดอะไร",
+      "Hint_3": "เกิดการแย่งกันกลางอากาศ",
+      "Hint_4": "ควันข้างในเปลี่ยนเป็นสีแดง",
+      "Hint_5": "ลูกแก้วที่คุณย่าส่งให้เนวิลล์"
+    },
+    {
+      "Question_ID": "HP01-HINT-033",
+      "Answer_Group_ID": "HP01-033",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 10,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "นิมบัส 2000",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Nimbus 2000"
+      ],
+      "Answer_Explanation": "นิมบัส 2000 · ไม้กวาดรุ่นสองพันของแฮร์รี่",
+      "Hint_1": "ต้องใช้นกฮูกหกตัวช่วยกันขน",
+      "Hint_2": "ผู้รับถูกขอให้เก็บเรื่องนี้เงียบไว้",
+      "Hint_3": "มัลฟอยพยายามฟ้องเรื่องพัสดุนี้",
+      "Hint_4": "มักกอนนากัลจัดหาให้ซีกเกอร์คนใหม่",
+      "Hint_5": "ไม้กวาดรุ่นสองพันของแฮร์รี่"
+    },
+    {
+      "Question_ID": "HP01-HINT-034",
+      "Answer_Group_ID": "HP01-034",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 10,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "ลูกควัฟเฟิล",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Quaffle"
+      ],
+      "Answer_Explanation": "ลูกควัฟเฟิล · ลูกสีแดงที่โยนผ่านห่วงได้สิบคะแนน",
+      "Hint_1": "มีเพียงลูกเดียวในชุด",
+      "Hint_2": "มีขนาดใกล้เคียงลูกฟุตบอล",
+      "Hint_3": "คีปเปอร์พยายามกันลูกนี้",
+      "Hint_4": "เชสเซอร์ส่งมันให้กัน",
+      "Hint_5": "ลูกสีแดงที่โยนผ่านห่วงได้สิบคะแนน"
+    },
+    {
+      "Question_ID": "HP01-HINT-035",
+      "Answer_Group_ID": "HP01-035",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 10,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "ลูกบลัดเจอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Bludger"
+      ],
+      "Answer_Explanation": "ลูกบลัดเจอร์ · ลูกสีดำที่ไล่ชนผู้เล่นควิดดิช",
+      "Hint_1": "ถูกยึดไว้ในกล่องเพื่อความปลอดภัย",
+      "Hint_2": "มีสองลูกต่อชุด",
+      "Hint_3": "พยายามทำให้ผู้เล่นตกจากไม้กวาด",
+      "Hint_4": "บีตเตอร์ใช้ไม้ตีเปลี่ยนทิศมัน",
+      "Hint_5": "ลูกสีดำที่ไล่ชนผู้เล่นควิดดิช"
+    },
+    {
+      "Question_ID": "HP01-HINT-036",
+      "Answer_Group_ID": "HP01-036",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 11,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "ลูกสนิชสีทอง",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Golden Snitch"
+      ],
+      "Answer_Explanation": "ลูกสนิชสีทอง · ลูกสีทองที่แฮร์รี่เกือบกลืน",
+      "Hint_1": "มีขนาดใกล้เคียงลูกวอลนัต",
+      "Hint_2": "เคลื่อนที่จนมองตามยาก",
+      "Hint_3": "การจับได้ทำให้การแข่งขันจบ",
+      "Hint_4": "มีปีกและมีค่าร้อยห้าสิบคะแนน",
+      "Hint_5": "ลูกสีทองที่แฮร์รี่เกือบกลืน"
+    },
+    {
+      "Question_ID": "HP01-HINT-037",
+      "Answer_Group_ID": "HP01-037",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 12,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "ผ้าคลุมล่องหน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Invisibility Cloak"
+      ],
+      "Answer_Explanation": "ผ้าคลุมล่องหน · ผ้าของพ่อที่ทำให้คนใต้ผ้าหายจากสายตา",
+      "Hint_1": "เคยถูกฝากไว้กับอาจารย์ใหญ่",
+      "Hint_2": "ถึงผู้รับโดยไม่มีชื่อผู้ส่ง",
+      "Hint_3": "เคยถูกลืมไว้บนยอดหอคอย",
+      "Hint_4": "เพื่อนสามคนใช้ร่วมกันได้",
+      "Hint_5": "ผ้าของพ่อที่ทำให้คนใต้ผ้าหายจากสายตา"
+    },
+    {
+      "Question_ID": "HP01-HINT-038",
+      "Answer_Group_ID": "HP01-038",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 12,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "กระจกเงาแห่งแอริเซด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Mirror of Erised"
+      ],
+      "Answer_Explanation": "กระจกเงาแห่งแอริเซด · กระจกที่แสดงสิ่งที่ใจปรารถนาที่สุด",
+      "Hint_1": "มีกรอบทองและขาคล้ายกรงเล็บ",
+      "Hint_2": "เพื่อนสองคนมองแล้วเห็นไม่เหมือนกัน",
+      "Hint_3": "คนหนึ่งเห็นตนเป็นประธานนักเรียน",
+      "Hint_4": "ใช้ซ่อนศิลาในด่านสุดท้าย",
+      "Hint_5": "กระจกที่แสดงสิ่งที่ใจปรารถนาที่สุด"
+    },
+    {
+      "Question_ID": "HP01-HINT-039",
+      "Answer_Group_ID": "HP01-039",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 13,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "ศิลาอาถรรพ์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Philosophers Stone"
+      ],
+      "Answer_Explanation": "ศิลาอาถรรพ์ · ศิลาที่นิโคลัส เฟลมเมลสร้างและตกลงทำลาย",
+      "Hint_1": "เคยอยู่ในห่อเล็กที่ดูไม่มีราคา",
+      "Hint_2": "มีสีแดง",
+      "Hint_3": "เปลี่ยนโลหะให้เป็นทองได้",
+      "Hint_4": "ใช้ทำน้ำอมฤตแห่งชีวิต",
+      "Hint_5": "ศิลาที่นิโคลัส เฟลมเมลสร้างและตกลงทำลาย"
+    },
+    {
+      "Question_ID": "HP01-HINT-040",
+      "Answer_Group_ID": "HP01-040",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 13,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "น้ำอมฤตแห่งชีวิต",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Elixir of Life"
+      ],
+      "Answer_Explanation": "น้ำอมฤตแห่งชีวิต · ของเหลวที่ดื่มแล้วมีชีวิตยืนยาวไม่สิ้นสุดหากดื่มต่อไป",
+      "Hint_1": "คนสองคนตุนสิ่งนี้ไว้พอจัดการธุระ",
+      "Hint_2": "ต้องใช้ต่อเนื่องจึงคงผล",
+      "Hint_3": "เกี่ยวข้องกับอายุที่ยาวนานของเพเรเนลล์",
+      "Hint_4": "ผลิตได้ด้วยศิลาอาถรรพ์",
+      "Hint_5": "ของเหลวที่ดื่มแล้วมีชีวิตยืนยาวไม่สิ้นสุดหากดื่มต่อไป"
+    },
+    {
+      "Question_ID": "HP01-HINT-041",
+      "Answer_Group_ID": "HP01-041",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 16,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "กุญแจมีปีก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Winged Key"
+      ],
+      "Answer_Explanation": "กุญแจมีปีก · กุญแจที่แฮร์รี่ขี่ไม้กวาดไล่จับ",
+      "Hint_1": "เคยถูกคนก่อนหน้าจับมาแล้ว",
+      "Hint_2": "ต้องเลือกจากของหน้าตาคล้ายกันจำนวนมาก",
+      "Hint_3": "ตัวที่ถูกต้องสีเงินขนาดใหญ่",
+      "Hint_4": "ปีกสีฟ้าข้างหนึ่งยับ",
+      "Hint_5": "กุญแจที่แฮร์รี่ขี่ไม้กวาดไล่จับ"
+    },
+    {
+      "Question_ID": "HP01-HINT-042",
+      "Answer_Group_ID": "HP01-042",
+      "Mode": "HINT",
+      "Category_Tags": "SPECIAL_ITEM",
+      "Chapter": 16,
+      "Question_Text": "ของวิเศษใดตรงกับคำใบ้",
+      "Answer": "หมากรุกพ่อมด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Answer_Aliases": [
+        "Wizards Chess"
+      ],
+      "Answer_Explanation": "หมากรุกพ่อมด · เกมกระดานที่รอนรับบทเป็นม้า",
+      "Hint_1": "ตัวที่อยู่ในชุดเก่าเชื่อใจเจ้าของมากกว่า",
+      "Hint_2": "ตัวหมากแนะนำผู้เล่นได้",
+      "Hint_3": "ฝ่ายที่แพ้การปะทะถูกทำลาย",
+      "Hint_4": "มักกอนนากัลทำชุดขนาดยักษ์ไว้เฝ้าศิลา",
+      "Hint_5": "เกมกระดานที่รอนรับบทเป็นม้า"
+    },
+    {
+      "Question_ID": "HP01-MCQ-047",
+      "Answer_Group_ID": "HP01-047",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 1,
+      "Question_Text": "สัตว์ชนิดใดดูเหมือนกำลังอ่านแผนที่",
+      "Answer": "แมว",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps1/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "สุนัข",
+        "นกฮูก",
+        "คางคก",
+        "แมว"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 1 · แมว"
+    },
+    {
+      "Question_ID": "HP01-MCQ-048",
+      "Answer_Group_ID": "HP01-048",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 1,
+      "Question_Text": "ข่าวรายงานว่านกชนิดใดออกบินผิดเวลา",
+      "Answer": "นกฮูก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps1/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เหยี่ยว",
+        "นกพิราบ",
+        "อีกา",
+        "นกฮูก"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 1 · นกฮูก"
+    },
+    {
+      "Question_ID": "HP01-MCQ-050",
+      "Answer_Group_ID": "HP01-050",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 1,
+      "Question_Text": "ใครให้แฮกริดยืมพาหนะมาส่งทารก",
+      "Answer": "ซิเรียส",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps1/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เจมส์",
+        "ดัมเบิลดอร์",
+        "เวอร์นอน",
+        "ซิเรียส"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 1 · ซิเรียส"
+    },
+    {
+      "Question_ID": "HP01-MCQ-052",
+      "Answer_Group_ID": "HP01-052",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 1,
+      "Question_Text": "ดัมเบิลดอร์ทิ้งอะไรไว้เพื่ออธิบายเรื่องทารก",
+      "Answer": "จดหมาย",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps1/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "สมุดบันทึก",
+        "จดหมาย",
+        "หนังสือพิมพ์",
+        "ภาพถ่าย"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 1 · จดหมาย"
+    },
+    {
+      "Question_ID": "HP01-MCQ-058",
+      "Answer_Group_ID": "HP01-058",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 2,
+      "Question_Text": "ทำไมมิสซิสฟิกจึงรับฝากแฮร์รี่ไม่ได้",
+      "Answer": "ขาหัก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps2/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ขาหัก",
+        "ย้ายบ้าน",
+        "ไปเที่ยว",
+        "เป็นไข้"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 2 · ขาหัก"
+    },
+    {
+      "Question_ID": "HP01-MCQ-063",
+      "Answer_Group_ID": "HP01-063",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 2,
+      "Question_Text": "งูตัวที่แฮร์รี่คุยด้วยเกิดที่ไหน",
+      "Answer": "สวนสัตว์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps2/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ร้านสัตว์เลี้ยง",
+        "ป่าฝน",
+        "ฟาร์มงู",
+        "สวนสัตว์"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 2 · สวนสัตว์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-064",
+      "Answer_Group_ID": "HP01-064",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 2,
+      "Question_Text": "หลังป้าตัดผมแทบเกลี้ยงศีรษะ เช้าวันต่อมาเกิดอะไรขึ้น",
+      "Answer": "ผมยาวเท่าเดิม",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps2/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ผมเป็นสีแดง",
+        "ผมร่วงหมด",
+        "ผมยาวเท่าเดิม",
+        "ผมหยิกทั้งหัว"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 2 · ผมยาวเท่าเดิม"
+    },
+    {
+      "Question_ID": "HP01-MCQ-066",
+      "Answer_Group_ID": "HP01-066",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 2,
+      "Question_Text": "แฮร์รี่เคยหนีแก๊งดัดลีย์แล้วไปโผล่ที่ไหน",
+      "Answer": "หลังคาครัวโรงเรียน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps2/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "หลังคาครัวโรงเรียน",
+        "หอระฆัง",
+        "ชั้นใต้ดิน",
+        "ห้องครูใหญ่"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 2 · หลังคาครัวโรงเรียน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-069",
+      "Answer_Group_ID": "HP01-069",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 3,
+      "Question_Text": "ป้าเตรียมชุดนักเรียนให้แฮร์รี่อย่างไร",
+      "Answer": "ย้อมเสื้อเก่าดัดลีย์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps3/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ย้อมเสื้อเก่าดัดลีย์",
+        "เย็บจากผ้าม่าน",
+        "ซื้อชุดมือสอง",
+        "สั่งตัดใหม่"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 3 · ย้อมเสื้อเก่าดัดลีย์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-072",
+      "Answer_Group_ID": "HP01-072",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 3,
+      "Question_Text": "หลังจดหมายฉบับแรก แฮร์รี่ถูกย้ายไปนอนที่ไหน",
+      "Answer": "ห้องนอนเล็กของดัดลีย์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps3/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ห้องใต้หลังคา",
+        "ห้องรับแขก",
+        "ห้องนอนเล็กของดัดลีย์",
+        "โรงรถ"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 3 · ห้องนอนเล็กของดัดลีย์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-073",
+      "Answer_Group_ID": "HP01-073",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 3,
+      "Question_Text": "ลุงเวอร์นอนปิดช่องรับจดหมายด้วยวิธีใด",
+      "Answer": "ตอกตะปู",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps3/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ใช้แม่กุญแจ",
+        "อุดขี้ผึ้ง",
+        "ตอกตะปู",
+        "ติดเทปกาว"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 3 · ตอกตะปู"
+    },
+    {
+      "Question_ID": "HP01-MCQ-074",
+      "Answer_Group_ID": "HP01-074",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 3,
+      "Question_Text": "จดหมายบางส่วนถูกซ่อนไว้ในอาหารใด",
+      "Answer": "ไข่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps3/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "พาย",
+        "ไข่",
+        "นม",
+        "ขนมปัง"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 3 · ไข่"
+    },
+    {
+      "Question_ID": "HP01-MCQ-075",
+      "Answer_Group_ID": "HP01-075",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 3,
+      "Question_Text": "วันอาทิตย์จดหมายทะลักเข้ามาทางใด",
+      "Answer": "เตาผิง",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps3/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ช่องระบายอากาศ",
+        "เตาผิง",
+        "อ่างล้างจาน",
+        "ประตูหลัง"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 3 · เตาผิง"
+    },
+    {
+      "Question_ID": "HP01-MCQ-083",
+      "Answer_Group_ID": "HP01-083",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 4,
+      "Question_Text": "เดอร์สลีย์อ้างว่าพ่อแม่แฮร์รี่เสียชีวิตเพราะอะไร",
+      "Answer": "รถชน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps4/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "รถชน",
+        "เครื่องบินตก",
+        "จมน้ำ",
+        "ไฟไหม้"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 4 · รถชน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-086",
+      "Answer_Group_ID": "HP01-086",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 4,
+      "Question_Text": "คำว่ามักเกิ้ลใช้เรียกใคร",
+      "Answer": "คนไร้เวทมนตร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps4/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "คนไร้เวทมนตร์",
+        "พ่อมดฝึกหัด",
+        "นักเรียนปีหนึ่ง",
+        "คนทำงานกระทรวง"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 4 · คนไร้เวทมนตร์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-087",
+      "Answer_Group_ID": "HP01-087",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 4,
+      "Question_Text": "เวอร์นอนพูดถึงใครอย่างดูหมิ่นจนแฮกริดหมดความอดทน",
+      "Answer": "ดัมเบิลดอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps4/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ลิลี่",
+        "มักกอนนากัล",
+        "ดัมเบิลดอร์",
+        "เจมส์"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 4 · ดัมเบิลดอร์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-088",
+      "Answer_Group_ID": "HP01-088",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 4,
+      "Question_Text": "แฮกริดตั้งใจเสกดัดลีย์ให้เป็นสัตว์ชนิดใดทั้งตัว",
+      "Answer": "หมู",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps4/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "หนู",
+        "ลา",
+        "หมู",
+        "กบ"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 4 · หมู"
+    },
+    {
+      "Question_ID": "HP01-MCQ-089",
+      "Answer_Group_ID": "HP01-089",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 4,
+      "Question_Text": "แฮกริดใช้อะไรดัดปืนของเวอร์นอนจนเป็นปม",
+      "Answer": "มือเปล่า",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps4/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "มือเปล่า",
+        "คีม",
+        "ร่ม",
+        "ไม้กายสิทธิ์"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 4 · มือเปล่า"
+    },
+    {
+      "Question_ID": "HP01-MCQ-092",
+      "Answer_Group_ID": "HP01-092",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 5,
+      "Question_Text": "ก็อบลินที่พาแฮร์รี่ลงไปยังห้องนิรภัยชื่ออะไร",
+      "Answer": "กริ๊ปฮุก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ออลลิแวนเดอร์",
+        "ทอม",
+        "บินส์",
+        "กริ๊ปฮุก"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 5 · กริ๊ปฮุก"
+    },
+    {
+      "Question_ID": "HP01-MCQ-095",
+      "Answer_Group_ID": "HP01-095",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 5,
+      "Question_Text": "ตอนแฮกริดเปิดห้องนิรภัยที่เก็บของให้ฮอกวอตส์ แฮร์รี่เห็นอะไรอยู่ข้างใน",
+      "Answer": "ห่อกระดาษสีน้ำตาลเล็ก ๆ",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "กล่องไม้กายสิทธิ์",
+        "ม้วนแผนที่ผูกริบบิ้น",
+        "ห่อกระดาษสีน้ำตาลเล็ก ๆ",
+        "หีบใส่เหรียญทอง"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 5 · ห่อกระดาษสีน้ำตาลเล็ก ๆ"
+    },
+    {
+      "Question_ID": "HP01-MCQ-096",
+      "Answer_Group_ID": "HP01-096",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 5,
+      "Question_Text": "แฮร์รี่พบมัลฟอยครั้งแรกขณะทำอะไร",
+      "Answer": "ลองเสื้อคลุม",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เปิดบัญชี",
+        "ซื้อไม้กายสิทธิ์",
+        "ลองเสื้อคลุม",
+        "เลือกนกฮูก"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 5 · ลองเสื้อคลุม"
+    },
+    {
+      "Question_ID": "HP01-MCQ-098",
+      "Answer_Group_ID": "HP01-098",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 5,
+      "Question_Text": "นักเรียนปีหนึ่งถูกห้ามนำอะไรมาเอง",
+      "Answer": "ไม้กวาด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ตาชั่ง",
+        "ไม้กวาด",
+        "กล้องโทรทรรศน์",
+        "ถุงมือ"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 5 · ไม้กวาด"
+    },
+    {
+      "Question_ID": "HP01-MCQ-099",
+      "Answer_Group_ID": "HP01-099",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 5,
+      "Question_Text": "แกนไม้กายสิทธิ์ของแฮร์รี่ทำจากอะไร",
+      "Answer": "ขนนกฟีนิกซ์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps5/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ขนนกฟีนิกซ์",
+        "ขนนกฮูก",
+        "ขนยูนิคอร์น",
+        "เอ็นหัวใจมังกร"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 5 · ขนนกฟีนิกซ์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-103",
+      "Answer_Group_ID": "HP01-103",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 6,
+      "Question_Text": "รถไฟไปฮอกวอตส์ออกจากสถานีใด",
+      "Answer": "คิงส์ครอส",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "วอเตอร์ลู",
+        "คิงส์ครอส",
+        "แพดดิงตัน",
+        "วิกตอเรีย"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 6 · คิงส์ครอส"
+    },
+    {
+      "Question_ID": "HP01-MCQ-106",
+      "Answer_Group_ID": "HP01-106",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 6,
+      "Question_Text": "ใครเป็นคนบอกวิธีผ่านแผงกั้นให้แฮร์รี่",
+      "Answer": "คุณนายวีสลีย์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เพอร์ซี่",
+        "คุณนายวีสลีย์",
+        "รอน",
+        "จินนี่"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 6 · คุณนายวีสลีย์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-109",
+      "Answer_Group_ID": "HP01-109",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 6,
+      "Question_Text": "รอนพยายามเสกหนูให้เป็นสีอะไร",
+      "Answer": "เหลือง",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "แดง",
+        "เหลือง",
+        "เขียว",
+        "น้ำเงิน"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 6 · เหลือง"
+    },
+    {
+      "Question_ID": "HP01-MCQ-110",
+      "Answer_Group_ID": "HP01-110",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 6,
+      "Question_Text": "การ์ดกบช็อกโกแลตใบแรกของแฮร์รี่เป็นรูปใคร",
+      "Answer": "ดัมเบิลดอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ดัมเบิลดอร์",
+        "มอร์กาน่า",
+        "คลิโอนา",
+        "เมอร์ลิน"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 6 · ดัมเบิลดอร์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-111",
+      "Answer_Group_ID": "HP01-111",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 6,
+      "Question_Text": "เฮอร์ไมโอนี่มาถามหาอะไรในตู้รถไฟ",
+      "Answer": "คางคก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "หนู",
+        "นกฮูก",
+        "แมว",
+        "คางคก"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 6 · คางคก"
+    },
+    {
+      "Question_ID": "HP01-MCQ-114",
+      "Answer_Group_ID": "HP01-114",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 6,
+      "Question_Text": "สแคบเบอร์สกัดนิ้วใครบนรถไฟ",
+      "Answer": "กอยล์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps6/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "แครบ",
+        "มัลฟอย",
+        "กอยล์",
+        "รอน"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 6 · กอยล์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-118",
+      "Answer_Group_ID": "HP01-118",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 7,
+      "Question_Text": "ใครวิ่งไปที่โต๊ะทั้งที่ยังสวมหมวก",
+      "Answer": "เนวิลล์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "แฮร์รี่",
+        "มัลฟอย",
+        "รอน",
+        "เนวิลล์"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 7 · เนวิลล์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-119",
+      "Answer_Group_ID": "HP01-119",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 7,
+      "Question_Text": "แฮร์รี่คิดขอไม่ให้หมวกส่งไปบ้านใด",
+      "Answer": "สลิธีริน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "กริฟฟินดอร์",
+        "เรเวนคลอ",
+        "สลิธีริน",
+        "ฮัฟเฟิลพัฟ"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 7 · สลิธีริน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-120",
+      "Answer_Group_ID": "HP01-120",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 7,
+      "Question_Text": "ผีประจำบ้านกริฟฟินดอร์คือใคร",
+      "Answer": "นิกหัวเกือบขาด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "นิกหัวเกือบขาด",
+        "บาทหลวงอ้วน",
+        "บารอนเลือด",
+        "สุภาพสตรีสีเทา"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 7 · นิกหัวเกือบขาด"
+    },
+    {
+      "Question_ID": "HP01-MCQ-121",
+      "Answer_Group_ID": "HP01-121",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 7,
+      "Question_Text": "เพดานห้องโถงใหญ่เลียนแบบอะไร",
+      "Answer": "ท้องฟ้าภายนอก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ท้องฟ้าภายนอก",
+        "พื้นทะเล",
+        "แผนที่โลก",
+        "ป่าในฤดูหนาว"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 7 · ท้องฟ้าภายนอก"
+    },
+    {
+      "Question_ID": "HP01-MCQ-126",
+      "Answer_Group_ID": "HP01-126",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 7,
+      "Question_Text": "เนวิลล์เล่าว่าญาติทำอะไรจนพบว่าเขามีเวทมนตร์",
+      "Answer": "ทำตกจากหน้าต่าง",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps7/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ทำตกจากหน้าต่าง",
+        "ขังในตู้",
+        "ให้จับไม้กายสิทธิ์",
+        "ให้ขี่จักรยาน"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 7 · ทำตกจากหน้าต่าง"
+    },
+    {
+      "Question_ID": "HP01-MCQ-128",
+      "Answer_Group_ID": "HP01-128",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 8,
+      "Question_Text": "แมวของฟิลช์ชื่ออะไร",
+      "Answer": "มิสซิสนอร์ริส",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เฮ็ดวิก",
+        "ฟาง",
+        "เทรเวอร์",
+        "มิสซิสนอร์ริส"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 8 · มิสซิสนอร์ริส"
+    },
+    {
+      "Question_ID": "HP01-MCQ-129",
+      "Answer_Group_ID": "HP01-129",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 8,
+      "Question_Text": "วิชาใดสอนโดยผี",
+      "Answer": "ประวัติศาสตร์เวทมนตร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "คาถา",
+        "แปลงร่าง",
+        "ประวัติศาสตร์เวทมนตร์",
+        "สมุนไพรศาสตร์"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 8 · ประวัติศาสตร์เวทมนตร์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-133",
+      "Answer_Group_ID": "HP01-133",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 8,
+      "Question_Text": "ห้องเรียนของควีเรลล์มีกลิ่นอะไร",
+      "Answer": "กระเทียม",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "หัวหอม",
+        "กระเทียม",
+        "อบเชย",
+        "กำมะถัน"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 8 · กระเทียม"
+    },
+    {
+      "Question_ID": "HP01-MCQ-135",
+      "Answer_Group_ID": "HP01-135",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 8,
+      "Question_Text": "เนวิลล์ใส่อะไรก่อนยกหม้อออกจากไฟจนเกิดอุบัติเหตุ",
+      "Answer": "ขนเม่น",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ทาก",
+        "ขนเม่น",
+        "ใบตำแย",
+        "เขี้ยวงู"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 8 · ขนเม่น"
+    },
+    {
+      "Question_ID": "HP01-MCQ-136",
+      "Answer_Group_ID": "HP01-136",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 8,
+      "Question_Text": "ทำไมข่าวบุกรุกกริงกอตส์จึงทำให้แฮร์รี่นึกถึงห่อของที่แฮกริดนำออกมา",
+      "Answer": "ห้องที่ถูกบุกรุกเพิ่งถูกขนของออกในวันที่ทั้งคู่ไปธนาคาร",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "หนังสือพิมพ์ลงรูปห่อของไว้ด้วย",
+        "ข่าวระบุว่าคนร้ายขโมยห่อของไปได้",
+        "ข่าวระบุชื่อแฮกริดเป็นผู้ต้องสงสัย",
+        "ห้องที่ถูกบุกรุกเพิ่งถูกขนของออกในวันที่ทั้งคู่ไปธนาคาร"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 8 · ห้องที่ถูกบุกรุกเพิ่งถูกขนของออกในวันที่ทั้งคู่ไปธนาคาร"
+    },
+    {
+      "Question_ID": "HP01-MCQ-138",
+      "Answer_Group_ID": "HP01-138",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 8,
+      "Question_Text": "ใครเป็นคนแรกที่ทำให้ไม้ขีดเปลี่ยนรูปได้บางส่วน",
+      "Answer": "เฮอร์ไมโอนี่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps8/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เนวิลล์",
+        "แฮร์รี่",
+        "รอน",
+        "เฮอร์ไมโอนี่"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 8 · เฮอร์ไมโอนี่"
+    },
+    {
+      "Question_ID": "HP01-MCQ-140",
+      "Answer_Group_ID": "HP01-140",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 9,
+      "Question_Text": "ใครสอนวิชาการบิน",
+      "Answer": "มาดามฮูช",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "มาดามพินซ์",
+        "มาดามพอมฟรีย์",
+        "มาดามมัลกิ้น",
+        "มาดามฮูช"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 9 · มาดามฮูช"
+    },
+    {
+      "Question_ID": "HP01-MCQ-143",
+      "Answer_Group_ID": "HP01-143",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 9,
+      "Question_Text": "ใครเห็นแฮร์รี่พุ่งรับลูกแก้วจากหน้าต่าง",
+      "Answer": "มักกอนนากัล",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "มักกอนนากัล",
+        "ฟลิตวิก",
+        "สเนป",
+        "ควีเรลล์"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 9 · มักกอนนากัล"
+    },
+    {
+      "Question_ID": "HP01-MCQ-144",
+      "Answer_Group_ID": "HP01-144",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 9,
+      "Question_Text": "มักกอนนากัลเรียกหาใครจนแฮร์รี่เข้าใจผิดว่ากำลังจะถูกตีด้วยไม้",
+      "Answer": "วู้ด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "วู้ด",
+        "ฟิลช์",
+        "พีฟส์",
+        "ฟลินต์"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 9 · วู้ด"
+    },
+    {
+      "Question_ID": "HP01-MCQ-146",
+      "Answer_Group_ID": "HP01-146",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 9,
+      "Question_Text": "ใครอาสาเป็นผู้ช่วยแฮร์รี่ในการดวล",
+      "Answer": "รอน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เนวิลล์",
+        "เพอร์ซี่",
+        "รอน",
+        "เฟร็ด"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 9 · รอน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-147",
+      "Answer_Group_ID": "HP01-147",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 9,
+      "Question_Text": "เฮอร์ไมโอนี่ใช้คาถาอะไรเปิดประตูที่ล็อก",
+      "Answer": "Alohomora",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "Locomotor Mortis",
+        "Petrificus Totalus",
+        "Wingardium Leviosa",
+        "Alohomora"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 9 · Alohomora"
+    },
+    {
+      "Question_ID": "HP01-MCQ-148",
+      "Answer_Group_ID": "HP01-148",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 9,
+      "Question_Text": "สุนัขสามหัวยืนอยู่บนอะไร",
+      "Answer": "ประตูกล",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ประตูกล",
+        "ฝาบ่อ",
+        "พรมแดง",
+        "กล่องไม้"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 9 · ประตูกล"
+    },
+    {
+      "Question_ID": "HP01-MCQ-150",
+      "Answer_Group_ID": "HP01-150",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 9,
+      "Question_Text": "นอกจากสามเพื่อนสนิทแล้วใครเจอปุกปุยในคืนดวลด้วย",
+      "Answer": "เนวิลล์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps9/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เพอร์ซี่",
+        "เนวิลล์",
+        "ซีมัส",
+        "ดีน"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 9 · เนวิลล์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-155",
+      "Answer_Group_ID": "HP01-155",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 10,
+      "Question_Text": "วู้ดใช้อะไรฝึกให้แฮร์รี่จับแทนสนิช",
+      "Answer": "ลูกกอล์ฟ",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ลูกปิงปอง",
+        "ลูกเทนนิส",
+        "ลูกกอล์ฟ",
+        "ลูกแก้ว"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 10 · ลูกกอล์ฟ"
+    },
+    {
+      "Question_ID": "HP01-MCQ-156",
+      "Answer_Group_ID": "HP01-156",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 10,
+      "Question_Text": "ในคาบคาถาวันฮาโลวีนต้องทำให้อะไรลอย",
+      "Answer": "ขนนก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "กระดาษ",
+        "หนังสือ",
+        "ขนนก",
+        "แก้วน้ำ"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 10 · ขนนก"
+    },
+    {
+      "Question_ID": "HP01-MCQ-157",
+      "Answer_Group_ID": "HP01-157",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 10,
+      "Question_Text": "ใครประกาศว่ามีโทรลล์อยู่ในคุกใต้ดิน",
+      "Answer": "ควีเรลล์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ฟิลช์",
+        "เพอร์ซี่",
+        "สเนป",
+        "ควีเรลล์"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 10 · ควีเรลล์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-158",
+      "Answer_Group_ID": "HP01-158",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 10,
+      "Question_Text": "เฮอร์ไมโอนี่ร้องไห้อยู่ที่ไหน",
+      "Answer": "ห้องน้ำหญิง",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ห้องโถงใหญ่",
+        "ห้องน้ำหญิง",
+        "ห้องพยาบาล",
+        "ห้องสมุด"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 10 · ห้องน้ำหญิง"
+    },
+    {
+      "Question_ID": "HP01-MCQ-159",
+      "Answer_Group_ID": "HP01-159",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 10,
+      "Question_Text": "ไม้กายสิทธิ์แฮร์รี่เข้าไปติดที่ใดของโทรลล์",
+      "Answer": "รูจมูก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "รูจมูก",
+        "นิ้วเท้า",
+        "ปาก",
+        "หู"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 10 · รูจมูก"
+    },
+    {
+      "Question_ID": "HP01-MCQ-160",
+      "Answer_Group_ID": "HP01-160",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 10,
+      "Question_Text": "รอนทำให้สิ่งใดตกใส่หัวโทรลล์",
+      "Answer": "กระบอง",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps10/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "โคมไฟ",
+        "กระบอง",
+        "ประตู",
+        "อ่างล้างมือ"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 10 · กระบอง"
+    },
+    {
+      "Question_ID": "HP01-MCQ-163",
+      "Answer_Group_ID": "HP01-163",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 11,
+      "Question_Text": "หนังสือที่สเนปยึดจากแฮร์รี่เกี่ยวกับอะไร",
+      "Answer": "ประวัติควิดดิช",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ปรุงยา",
+        "ประวัติควิดดิช",
+        "สัตว์วิเศษ",
+        "ประวัติฮอกวอตส์"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 11 · ประวัติควิดดิช"
+    },
+    {
+      "Question_ID": "HP01-MCQ-164",
+      "Answer_Group_ID": "HP01-164",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 11,
+      "Question_Text": "ใครช่วยสเนปจัดการผ้าพันแผลที่ขา",
+      "Answer": "ฟิลช์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ฟิลช์",
+        "แฮกริด",
+        "ฟลิตวิก",
+        "ควีเรลล์"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 11 · ฟิลช์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-165",
+      "Answer_Group_ID": "HP01-165",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 11,
+      "Question_Text": "กริฟฟินดอร์แข่งกับบ้านใดในนัดแรก",
+      "Answer": "สลิธีริน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ฮัฟเฟิลพัฟ",
+        "เรเวนคลอ",
+        "ไม่มีคู่แข่ง",
+        "สลิธีริน"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 11 · สลิธีริน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-166",
+      "Answer_Group_ID": "HP01-166",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 11,
+      "Question_Text": "ใครพากย์การแข่งขัน",
+      "Answer": "ลี จอร์แดน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เพอร์ซี่ วีสลีย์",
+        "เฟร็ด วีสลีย์",
+        "ลี จอร์แดน",
+        "โอลิเวอร์ วู้ด"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 11 · ลี จอร์แดน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-170",
+      "Answer_Group_ID": "HP01-170",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 11,
+      "Question_Text": "ใครถูกเฮอร์ไมโอนี่ชนล้มระหว่างรีบไปหาสเนป",
+      "Answer": "ควีเรลล์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ฟิลช์",
+        "ดัมเบิลดอร์",
+        "แฮกริด",
+        "ควีเรลล์"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 11 · ควีเรลล์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-171",
+      "Answer_Group_ID": "HP01-171",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 11,
+      "Question_Text": "แฮร์รี่จับสนิชนัดแรกด้วยอวัยวะใด",
+      "Answer": "ปาก",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps11/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ข้อพับแขน",
+        "มือขวา",
+        "ปาก",
+        "มือซ้าย"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 11 · ปาก"
+    },
+    {
+      "Question_ID": "HP01-MCQ-177",
+      "Answer_Group_ID": "HP01-177",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 12,
+      "Question_Text": "แฮกริดทำอะไรให้แฮร์รี่เป็นของขวัญ",
+      "Answer": "ขลุ่ยไม้",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ถุงมือ",
+        "ขลุ่ยไม้",
+        "หมวกไหมพรม",
+        "ไม้กวาด"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 12 · ขลุ่ยไม้"
+    },
+    {
+      "Question_ID": "HP01-MCQ-181",
+      "Answer_Group_ID": "HP01-181",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 12,
+      "Question_Text": "อะไรทำให้แฮร์รี่ต้องรีบหนีออกจากเขตหวงห้าม",
+      "Answer": "หนังสือกรีดร้อง",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ประตูปิดเอง",
+        "กระจกแตก",
+        "หนังสือกรีดร้อง",
+        "เทียนดับ"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 12 · หนังสือกรีดร้อง"
+    },
+    {
+      "Question_ID": "HP01-MCQ-182",
+      "Answer_Group_ID": "HP01-182",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 12,
+      "Question_Text": "แฮร์รี่เห็นใครในกระจกครั้งแรก",
+      "Answer": "ครอบครัว",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เพื่อนร่วมทีม",
+        "อาจารย์ทั้งโรงเรียน",
+        "ตัวเองตอนโตคนเดียว",
+        "ครอบครัว"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 12 · ครอบครัว"
+    },
+    {
+      "Question_ID": "HP01-MCQ-183",
+      "Answer_Group_ID": "HP01-183",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 12,
+      "Question_Text": "รอนเห็นตนเองมีตำแหน่งอะไรนอกจากกัปตันควิดดิช",
+      "Answer": "ประธานนักเรียน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ประธานนักเรียน",
+        "ผู้ตัดสิน",
+        "รัฐมนตรี",
+        "อาจารย์ใหญ่"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 12 · ประธานนักเรียน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-184",
+      "Answer_Group_ID": "HP01-184",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 12,
+      "Question_Text": "ดัมเบิลดอร์บอกว่าเห็นตัวเองถืออะไร",
+      "Answer": "ถุงเท้าขนสัตว์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ไม้กายสิทธิ์",
+        "หนังสือ",
+        "ถุงเท้าขนสัตว์",
+        "ลูกอม"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 12 · ถุงเท้าขนสัตว์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-186",
+      "Answer_Group_ID": "HP01-186",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 12,
+      "Question_Text": "ใครเก่งหมากรุกจนแฮร์รี่แพ้เป็นประจำ",
+      "Answer": "รอน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps12/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เนวิลล์",
+        "เพอร์ซี่",
+        "เฮอร์ไมโอนี่",
+        "รอน"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 12 · รอน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-187",
+      "Answer_Group_ID": "HP01-187",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 13,
+      "Question_Text": "เนวิลล์โดนคำสาปอะไรจากมัลฟอย",
+      "Answer": "คำสาปผูกขา",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "คำสาปผูกขา",
+        "คำสาปสะกดทั้งตัว",
+        "คำสาปใบ้",
+        "คำสาปหลับ"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 13 · คำสาปผูกขา"
+    },
+    {
+      "Question_ID": "HP01-MCQ-189",
+      "Answer_Group_ID": "HP01-189",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 13,
+      "Question_Text": "อะไรทำให้แฮร์รี่จำได้ว่าเคยอ่านชื่อเฟลมเมลที่ไหน",
+      "Answer": "การ์ดดัมเบิลดอร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "หนังสือพิมพ์",
+        "จดหมายจากบ้าน",
+        "รูปถ่าย",
+        "การ์ดดัมเบิลดอร์"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 13 · การ์ดดัมเบิลดอร์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-190",
+      "Answer_Group_ID": "HP01-190",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 13,
+      "Question_Text": "เฟลมเมลมีชื่อเสียงด้านใด",
+      "Answer": "เล่นแร่แปรธาตุ",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เลี้ยงมังกร",
+        "เล่นแร่แปรธาตุ",
+        "พยากรณ์",
+        "ประดิษฐ์ไม้กวาด"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 13 · เล่นแร่แปรธาตุ"
+    },
+    {
+      "Question_ID": "HP01-MCQ-193",
+      "Answer_Group_ID": "HP01-193",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 13,
+      "Question_Text": "ศิลาเปลี่ยนโลหะอื่นให้เป็นอะไร",
+      "Answer": "ทองคำ",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เงิน",
+        "ตะกั่ว",
+        "ทองแดง",
+        "ทองคำ"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 13 · ทองคำ"
+    },
+    {
+      "Question_ID": "HP01-MCQ-194",
+      "Answer_Group_ID": "HP01-194",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 13,
+      "Question_Text": "ใครเป็นกรรมการนัดที่กริฟฟินดอร์พบฮัฟเฟิลพัฟ",
+      "Answer": "สเนป",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ฟลิตวิก",
+        "วู้ด",
+        "สเนป",
+        "ฮูช"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 13 · สเนป"
+    },
+    {
+      "Question_ID": "HP01-MCQ-196",
+      "Answer_Group_ID": "HP01-196",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 13,
+      "Question_Text": "แฮร์รี่ตามสเนปไปที่ป่าด้วยวิธีใด",
+      "Answer": "ขี่ไม้กวาด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps13/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เดินตามฟาง",
+        "วิ่งตาม",
+        "ขี่ไม้กวาด",
+        "สวมผ้าคลุม"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 13 · ขี่ไม้กวาด"
+    },
+    {
+      "Question_ID": "HP01-MCQ-199",
+      "Answer_Group_ID": "HP01-199",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 14,
+      "Question_Text": "แฮกริดได้ไข่มังกรจากกิจกรรมใด",
+      "Answer": "เล่นไพ่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "จับฉลาก",
+        "เล่นไพ่",
+        "แข่งหมากรุก",
+        "ชนะพนันควิดดิช"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 14 · เล่นไพ่"
+    },
+    {
+      "Question_ID": "HP01-MCQ-201",
+      "Answer_Group_ID": "HP01-201",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 14,
+      "Question_Text": "นอร์เบิร์ตเป็นมังกรพันธุ์ใด",
+      "Answer": "หลังอานนอร์เวย์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เขาสั้นสวีเดน",
+        "หลังอานนอร์เวย์",
+        "เฮบริเดียนสีดำ",
+        "เวลส์สีเขียว"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 14 · หลังอานนอร์เวย์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-204",
+      "Answer_Group_ID": "HP01-204",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 14,
+      "Question_Text": "ใครแอบดูมังกรฟักจากนอกหน้าต่าง",
+      "Answer": "มัลฟอย",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เนวิลล์",
+        "เพอร์ซี่",
+        "มัลฟอย",
+        "ฟิลช์"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 14 · มัลฟอย"
+    },
+    {
+      "Question_ID": "HP01-MCQ-205",
+      "Answer_Group_ID": "HP01-205",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 14,
+      "Question_Text": "ใครถูกลูกมังกรกัดมือ",
+      "Answer": "รอน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "แฮร์รี่",
+        "รอน",
+        "มัลฟอย",
+        "เฮอร์ไมโอนี่"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 14 · รอน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-207",
+      "Answer_Group_ID": "HP01-207",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 14,
+      "Question_Text": "มัลฟอยรู้กำหนดการส่งมังกรจากที่ใด",
+      "Answer": "จดหมายในหนังสือที่ยืม",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ป้ายประกาศ",
+        "จดหมายในหนังสือที่ยืม",
+        "บันทึกของแฮกริด",
+        "บทสนทนาที่โต๊ะอาหาร"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 14 · จดหมายในหนังสือที่ยืม"
+    },
+    {
+      "Question_ID": "HP01-MCQ-208",
+      "Answer_Group_ID": "HP01-208",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 14,
+      "Question_Text": "ใครสองคนขนลังมังกรขึ้นหอคอย",
+      "Answer": "แฮร์รี่กับเฮอร์ไมโอนี่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เฟร็ดกับจอร์จ",
+        "แฮร์รี่กับรอน",
+        "แฮร์รี่กับเฮอร์ไมโอนี่",
+        "รอนกับเนวิลล์"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 14 · แฮร์รี่กับเฮอร์ไมโอนี่"
+    },
+    {
+      "Question_ID": "HP01-MCQ-210",
+      "Answer_Group_ID": "HP01-210",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 14,
+      "Question_Text": "จุดหมายปลายทางของนอร์เบิร์ตคือประเทศใด",
+      "Answer": "โรมาเนีย",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps14/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "นอร์เวย์",
+        "กรีซ",
+        "สวีเดน",
+        "โรมาเนีย"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 14 · โรมาเนีย"
+    },
+    {
+      "Question_ID": "HP01-MCQ-211",
+      "Answer_Group_ID": "HP01-211",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 15,
+      "Question_Text": "ทำไมเนวิลล์จึงออกจากหอตอนกลางคืน",
+      "Answer": "ตั้งใจเตือนเพื่อน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ไปดูมังกร",
+        "ตั้งใจเตือนเพื่อน",
+        "นัดดวล",
+        "ตามหาคางคก"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 15 · ตั้งใจเตือนเพื่อน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-213",
+      "Answer_Group_ID": "HP01-213",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 15,
+      "Question_Text": "ใครพานักเรียนเข้าไปทำงานในป่าระหว่างกักบริเวณ",
+      "Answer": "แฮกริด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "สเนป",
+        "ฟิลช์",
+        "มักกอนนากัล",
+        "แฮกริด"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 15 · แฮกริด"
+    },
+    {
+      "Question_ID": "HP01-MCQ-217",
+      "Answer_Group_ID": "HP01-217",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 15,
+      "Question_Text": "เซนทอร์พูดถึงดาวเคราะห์ดวงใดว่าสว่างเป็นพิเศษ",
+      "Answer": "ดาวอังคาร",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ดาวอังคาร",
+        "ดาวเสาร์",
+        "ดาวศุกร์",
+        "ดาวพฤหัสบดี"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 15 · ดาวอังคาร"
+    },
+    {
+      "Question_ID": "HP01-MCQ-218",
+      "Answer_Group_ID": "HP01-218",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 15,
+      "Question_Text": "ใครยอมให้แฮร์รี่ขึ้นขี่หลังเพื่อพาออกจากอันตราย",
+      "Answer": "ฟิเรนเซ่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "โรแนน",
+        "เบน",
+        "ฟาง",
+        "ฟิเรนเซ่"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 15 · ฟิเรนเซ่"
+    },
+    {
+      "Question_ID": "HP01-MCQ-220",
+      "Answer_Group_ID": "HP01-220",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 15,
+      "Question_Text": "ผู้ดื่มเลือดยูนิคอร์นต้องแลกการรอดชีวิตกับอะไร",
+      "Answer": "ชีวิตที่ต้องคำสาป",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ชีวิตที่ต้องคำสาป",
+        "สูญเสียเวทมนตร์",
+        "สูญเสียความจำ",
+        "พูดไม่ได้"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 15 · ชีวิตที่ต้องคำสาป"
+    },
+    {
+      "Question_ID": "HP01-MCQ-222",
+      "Answer_Group_ID": "HP01-222",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 15,
+      "Question_Text": "อะไรถูกส่งคืนให้แฮร์รี่หลังคืนกักบริเวณ",
+      "Answer": "ผ้าคลุมล่องหน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps15/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ผ้าคลุมล่องหน",
+        "หนังสือควิดดิช",
+        "ไม้กวาด",
+        "ขลุ่ย"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 15 · ผ้าคลุมล่องหน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-223",
+      "Answer_Group_ID": "HP01-223",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "ข้อสอบปฏิบัติวิชาคาถาให้ทำอะไร",
+      "Answer": "ทำให้สับปะรดเต้น",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ทำให้ขนนกลอย",
+        "แปลงหนูเป็นกล่อง",
+        "ทำให้สับปะรดเต้น",
+        "เปิดประตูล็อก"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 16 · ทำให้สับปะรดเต้น"
+    },
+    {
+      "Question_ID": "HP01-MCQ-226",
+      "Answer_Group_ID": "HP01-226",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "ดัมเบิลดอร์ถูกเรียกตัวไปที่ไหน",
+      "Answer": "กระทรวงเวทมนตร์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "โรงพยาบาล",
+        "สถานีรถไฟ",
+        "กระทรวงเวทมนตร์",
+        "กริงกอตส์"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 16 · กระทรวงเวทมนตร์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-227",
+      "Answer_Group_ID": "HP01-227",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "เฮอร์ไมโอนี่ใช้คาถาใดหยุดเนวิลล์",
+      "Answer": "Petrificus Totalus",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "Locomotor Mortis",
+        "Alohomora",
+        "Wingardium Leviosa",
+        "Petrificus Totalus"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 16 · Petrificus Totalus"
+    },
+    {
+      "Question_ID": "HP01-MCQ-228",
+      "Answer_Group_ID": "HP01-228",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "แฮร์รี่ใช้อะไรกล่อมปุกปุยให้หลับ",
+      "Answer": "ขลุ่ย",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ระฆัง",
+        "พิณ",
+        "ไวโอลิน",
+        "ขลุ่ย"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 16 · ขลุ่ย"
+    },
+    {
+      "Question_ID": "HP01-MCQ-229",
+      "Answer_Group_ID": "HP01-229",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "พืชที่รับตัวเด็กทั้งสามใต้ประตูกลคืออะไร",
+      "Answer": "กับดักมาร",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "อะโคไนต์",
+        "กับดักมาร",
+        "ต้นตำแย",
+        "บอระเพ็ด"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 16 · กับดักมาร"
+    },
+    {
+      "Question_ID": "HP01-MCQ-230",
+      "Answer_Group_ID": "HP01-230",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "ในเกมหมากรุกยักษ์ แฮร์รี่รับบทเป็นตัวใด",
+      "Answer": "บิชอป",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "บิชอป",
+        "เรือ",
+        "ม้า",
+        "ควีน"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 16 · บิชอป"
+    },
+    {
+      "Question_ID": "HP01-MCQ-231",
+      "Answer_Group_ID": "HP01-231",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "ด่านใดอยู่ระหว่างหมากรุกกับปริศนายา",
+      "Answer": "โทรลล์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "กระจก",
+        "กับดักมาร",
+        "โทรลล์",
+        "กุญแจบินได้"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 16 · โทรลล์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-232",
+      "Answer_Group_ID": "HP01-232",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "ขวดที่พาผ่านไฟสีดำไปข้างหน้ามีลักษณะอย่างไร",
+      "Answer": "เล็กที่สุด",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "สูงที่สุด",
+        "เล็กที่สุด",
+        "อยู่ริมซ้ายสุด",
+        "ใหญ่ที่สุด"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 16 · เล็กที่สุด"
+    },
+    {
+      "Question_ID": "HP01-MCQ-233",
+      "Answer_Group_ID": "HP01-233",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 16,
+      "Question_Text": "ทำไมแฮร์รี่กับเฮอร์ไมโอนี่จึงผ่านเปลวไฟสีดำไปด้วยกันไม่ได้",
+      "Answer": "ยาสำหรับเดินหน้ามีพอให้ดื่มเพียงคนเดียว",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps16/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "คนที่ดื่มยาต้องทิ้งไม้กายสิทธิ์ไว้",
+        "เปลวไฟจะดับเมื่อมีคนยืนบนพื้นห้อง",
+        "ยาสำหรับเดินหน้ามีพอให้ดื่มเพียงคนเดียว",
+        "ต้องมีคนคอยเปิดประตูไว้"
+      ],
+      "Answer_Index": 2,
+      "Answer_Explanation": "บทที่ 16 · ยาสำหรับเดินหน้ามีพอให้ดื่มเพียงคนเดียว"
+    },
+    {
+      "Question_ID": "HP01-MCQ-235",
+      "Answer_Group_ID": "HP01-235",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 17,
+      "Question_Text": "ใครยืนรออยู่ในห้องสุดท้าย",
+      "Answer": "ควีเรลล์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ฟิลช์",
+        "ควีเรลล์",
+        "แฮกริด",
+        "สเนป"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 17 · ควีเรลล์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-237",
+      "Answer_Group_ID": "HP01-237",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 17,
+      "Question_Text": "สเนปทำอะไรขณะจ้องแฮร์รี่ในนัดแรก",
+      "Answer": "ร่ายคาถาต้าน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ร่ายคาถาต้าน",
+        "สะกดไม้กวาด",
+        "เรียกสนิช",
+        "สาปกรรมการ"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 17 · ร่ายคาถาต้าน"
+    },
+    {
+      "Question_ID": "HP01-MCQ-238",
+      "Answer_Group_ID": "HP01-238",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 17,
+      "Question_Text": "เงื่อนไขที่ทำให้แฮร์รี่ได้ศิลาคืออะไร",
+      "Answer": "อยากพบแต่ไม่คิดใช้",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "อยากพบแต่ไม่คิดใช้",
+        "อยากมีชีวิตอมตะ",
+        "อยากเห็นครอบครัว",
+        "อยากร่ำรวย"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 17 · อยากพบแต่ไม่คิดใช้"
+    },
+    {
+      "Question_ID": "HP01-MCQ-240",
+      "Answer_Group_ID": "HP01-240",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 17,
+      "Question_Text": "อะไรทำให้ควีเรลล์สัมผัสแฮร์รี่แล้วเจ็บปวด",
+      "Answer": "การเสียสละของแม่",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ยาที่ดื่ม",
+        "คาถาจากรอน",
+        "ผ้าคลุมล่องหน",
+        "การเสียสละของแม่"
+      ],
+      "Answer_Index": 3,
+      "Answer_Explanation": "บทที่ 17 · การเสียสละของแม่"
+    },
+    {
+      "Question_ID": "HP01-MCQ-242",
+      "Answer_Group_ID": "HP01-242",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 17,
+      "Question_Text": "แฮกริดมอบอะไรให้แฮร์รี่ตอนพักฟื้น",
+      "Answer": "อัลบั้มรูปครอบครัว",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ไข่มังกร",
+        "อัลบั้มรูปครอบครัว",
+        "ขลุ่ยเลาใหม่",
+        "นกฮูก"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 17 · อัลบั้มรูปครอบครัว"
+    },
+    {
+      "Question_ID": "HP01-MCQ-243",
+      "Answer_Group_ID": "HP01-243",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 17,
+      "Question_Text": "ใครได้รับคะแนนพิเศษคนสุดท้ายในงานเลี้ยง",
+      "Answer": "เนวิลล์",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "เนวิลล์",
+        "แฮร์รี่",
+        "เฮอร์ไมโอนี่",
+        "รอน"
+      ],
+      "Answer_Index": 0,
+      "Answer_Explanation": "บทที่ 17 · เนวิลล์"
+    },
+    {
+      "Question_ID": "HP01-MCQ-244",
+      "Answer_Group_ID": "HP01-244",
+      "Mode": "MCQ",
+      "Category_Tags": "GENERAL",
+      "Chapter": 17,
+      "Question_Text": "ก่อนดัมเบิลดอร์ให้คะแนนเนวิลล์ สถานการณ์ชิงถ้วยบ้านเป็นอย่างไร",
+      "Answer": "กริฟฟินดอร์เสมอกับสลิธีริน",
+      "Reference_URL": "https://www.hp-lexicon.org/source/the-harry-potter-novels/ps/ps17/",
+      "Status": "ACTIVE",
+      "Choices": [
+        "ฮัฟเฟิลพัฟเสมอกับกริฟฟินดอร์",
+        "กริฟฟินดอร์เสมอกับสลิธีริน",
+        "กริฟฟินดอร์นำสลิธีรินแล้ว",
+        "เรเวนคลอยังนำทุกบ้าน"
+      ],
+      "Answer_Index": 1,
+      "Answer_Explanation": "บทที่ 17 · กริฟฟินดอร์เสมอกับสลิธีริน"
+    }
+  ]
+}

@@ -61,7 +61,7 @@ test("episode menu, playable Demo categories and rules", () => {
     assert.equal(typeof e.locked, "boolean");
     assert.equal(e.demo, e.id === "DEMO");
     assert.ok(
-      e.locked || e.demo || ["dunedays", "marvel-timeline"].includes(e.deck),
+      e.locked || e.demo || ["dunedays", "marvel-timeline", "hp01"].includes(e.deck),
       e.id + " has no playable deck",
     );
   }
